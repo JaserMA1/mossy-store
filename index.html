@@ -442,9 +442,9 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
 .pl{padding-top:14px;display:grid;justify-items:center;text-align:center}.pl h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;justify-content:center;font-weight:400}.pl h3 b{font:400 clamp(32px,2.7vw,42px)/1.15 'Kaushan Script',cursive}.pl h3 span{font:700 clamp(19px,1.45vw,23px)/1.5 var(--fa);color:#3f5a20}.pl p{font-weight:700;font-size:15.5px;margin:2px 0 8px}
 .pl ul{list-style:none;width:min(100%,290px);display:grid;gap:7px;margin:0 0 14px;padding:0}.pl li{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;white-space:nowrap}.pl li>i{flex:none;width:78px;height:8px;border-radius:9px;background:rgba(15,61,46,.14);overflow:hidden}.pl u{display:block;height:100%;border-radius:9px;background:var(--forest);transform-origin:100% 50%;transform:scaleX(0);transition:transform .8s var(--ease)}.pl li:nth-child(2) u{background:var(--coral);transition-delay:.1s}.pl li:nth-child(3) u{background:var(--lime);transition-delay:.2s}.doors.in .pl u{transform:none}.pl .bt{width:min(100%,290px);min-height:48px}
 /* three ways to reveal a tin, all on hover: nature parts (live), doors, window */
-.cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.cl,.cr{transition:transform 1.05s cubic-bezier(.3,1.05,.4,1)}.cl{transform-origin:20% 100%}.cr{transform-origin:80% 100%}
-.door:not(.open):hover .cl{transform:translateX(-16px)}.door:not(.open):hover .cr{transform:translateX(16px)}
-.open .cl{transform:translateX(-250px) rotate(-9deg)}.open .cr{transform:translateX(250px) rotate(9deg)}
+.cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.cl,.cr{transition:transform 1.05s cubic-bezier(.3,1.05,.4,1)}.cl,.cr{will-change:transform}.cl{transform-origin:calc(50% - 180px*var(--u,1)) 100%}.cr{transform-origin:calc(50% + 180px*var(--u,1)) 100%}
+.door:not(.open):hover .cl{transform:translateX(calc(-16px*var(--u,1)))}.door:not(.open):hover .cr{transform:translateX(calc(16px*var(--u,1)))}
+.open .cl{transform:translateX(calc(-250px*var(--u,1))) rotate(-9deg)}.open .cr{transform:translateX(calc(250px*var(--u,1))) rotate(9deg)}
 .doors:not([data-v=nature]) .cv,.doors:not([data-v=door]) .dleaf{display:none}
 [data-v=nature] .door:not(.open) .tn,[data-v=window] .door:not(.open) .tn{transform:translate(-50%,-50%) scale(.9)}[data-v=window] .door:not(.open) .grow{transform:scaleY(.6)}[data-v=window] .door:not(.open) .puff{transform:translateY(34px)}
 .doors:not([data-v=door]) .door.open{flex-grow:1.4}.doors:not([data-v=door]) .mo{padding-inline:22px}
@@ -528,7 +528,15 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
 @media (max-width:820px){#grain{display:none}.sway,.fly{animation:none!important}.bz,.rvb,.in .bz,.vis .rvb{filter:none!important}
  .nav::before{backdrop-filter:none;-webkit-backdrop-filter:none;-webkit-mask:none;mask:none;background:linear-gradient(var(--nv,var(--cream)) 60%,transparent)}body.inhero .nav::before{opacity:0}
  .fab{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--cream)}}
-@media (prefers-reduced-motion:reduce){.cue i,#names .eyebrow::after{animation:none!important}.dp{display:none}.dive{height:100vh}.pl u,.dleaf,.door,.sc,.door .tn,.mo,.grow,.puff,.steps li,#quiz .qcard,.qwk,.qt img{transition:none!important}#quiz .qwk,#quiz .opt,.door .run,.fly,.sway{animation:none!important}.cl,.cr{transition:none!important}#quiz .qwk{transform:translate(-52px,-52px) rotate(158deg)}#quiz .steps li{opacity:1}}
+.marq{overflow:hidden}.marq div,.door .run,.qwk,.sc,.ghost-word,#names .trio div{will-change:transform}
+/* the nav pill's ring grows as a layer of its own instead of repainting the bar */
+.nav :not(.menu)>.pill,.nav>.pill{animation:none!important;position:relative}
+.nav :not(.menu)>.pill::after,.nav>.pill::after{content:'';position:absolute;inset:-11px;border:11px solid var(--coral);border-radius:99px;pointer-events:none;opacity:0;animation:ring 5s 1.5s 3}
+@keyframes ring{0%{transform:scale(.86,.7);opacity:.6}22%,100%{transform:none;opacity:0}}
+/* phones: pinned screens keep one height while the browser bar slides away, and the drawings inside the scenes hold still (doors, tins and the cheetah still move) */
+@media (max-width:820px){#names .pin,#about .wrap,#why .pin{height:100svh}#end{min-height:100svh}
+ .grow,.puff,.world .grow,.world.up .grow{transition:none}.door .grow,.door .puff{transform:none}.door{transition:none}.dleaf{transition:transform 1s cubic-bezier(.45,.05,.2,1)}.open .dleaf.l,.open .dleaf.r{filter:none}}
+@media (prefers-reduced-motion:reduce){.nav .pill::after{animation:none!important}.cue i,#names .eyebrow::after{animation:none!important}.dp{display:none}.dive{height:100vh}.pl u,.dleaf,.door,.sc,.door .tn,.mo,.grow,.puff,.steps li,#quiz .qcard,.qwk,.qt img{transition:none!important}#quiz .qwk,#quiz .opt,.door .run,.fly,.sway{animation:none!important}.cl,.cr{transition:none!important}#quiz .qwk{transform:translate(-52px,-52px) rotate(158deg)}#quiz .steps li{opacity:1}}
 </style>
 </head>
 <body class="attop">
@@ -726,31 +734,46 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
       ${[[30, 330, 170, -22, '#6B8F3E'], [86, 336, 120, 8, '#86AB47'], [330, 330, 110, 18, '#6B8F3E'], [378, 346, 84, 40, '#86AB47']].map((a, i) => leaf(...a, i)).join('')}${flower(140, 262, '#FFBDBD')}
       <path d="M0 420C300 372 1100 372 1440 420Z" fill="#6B8F3E"/>` };
   $$('[data-scene]').forEach(s => s.innerHTML = S[s.dataset.scene]());
+  /* the parting leaves, clouds and trees: each side is a picture of its own, so opening slides two ready layers instead of redrawing the scene */
+  $$('.cv').forEach(l => { const r = l.cloneNode(true); l.after(r); [[l, 'cl'], [r, 'cr']].forEach(([s, me]) => { s.replaceChildren(...s.querySelector('.' + me).childNodes); s.classList.add(me); }); });
+  const fit = new ResizeObserver(e => e.forEach(q => { const u = Math.max(q.contentRect.width / 600, q.contentRect.height / 560).toFixed(3); if (q.target.u !== u) q.target.style.setProperty('--u', q.target.u = u); }));
+  $$('.arch').forEach(a => fit.observe(a));
 
   /* hero: GOOD ENERGY is cut out of the page; scrolling dives through the O, then everything grows */
   const hero = $('#top'), st = $('.dst'), cv = st.querySelector('canvas'), x = cv.getContext('2d'), ph = $('.dph'), world = $('.world'), tins = $('.dtins'), wk = $('.wkw'), logo = $('.dlogo'), gh = $('.gh'), sub = $('.dsub'), mk = st.querySelector('.mk'), run = world.querySelector('.run'), shade = $('.shade');
-  let W, H, lastP = -1, fall = 0;
-  function size() { const D = Math.min(2, devicePixelRatio || 1); if (W === st.clientWidth && H === st.clientHeight && x.D === D) return tick(); W = st.clientWidth; H = st.clientHeight; cv.width = Math.round(W * D); cv.height = Math.round(H * D); x.D = D; lastP = -1; tick(); }
+  let W, H, D, G, top0 = 0, hh = 0, lastP = -1, fall = 0, wkEnd = 0;
+  /* a style is written only when it really changes, and nothing is measured while scrolling */
+  const memo = new Map(), css = (el, k, v) => { const id = memo.get(el) || memo.set(el, {}).get(el); if (id[k] !== v) el.style[k] = id[k] = v; };
+  function size() {
+    const r = hero.getBoundingClientRect(), w = st.clientWidth, h = st.clientHeight; top0 = r.top + scrollY; hh = r.height; wkEnd = wk.offsetTop + wk.offsetHeight * .97;
+    const mob = w <= 820 || w < h, d = Math.min(mob ? 1.75 : 1.5, devicePixelRatio || 1);
+    if (w !== W || h !== H || d !== D) { W = w; H = h; D = d; cv.width = Math.round(W * D); cv.height = Math.round(H * D); }
+    x.setTransform(1, 0, 0, 1, 0, 0); x.font = '800 100px "Baloo Bhaijaan 2"'; x.direction = 'ltr'; x.textAlign = 'left';
+    const L = mob ? ['GOOD', 'ENERGY'] : ['GOOD ENERGY'], ws = L.map(t => x.measureText(t).width), fs = Math.min(W * (mob ? .88 : .8) / Math.max(...ws) * 100, H * (mob ? .15 : .27)), lh = fs * .83, top = mob ? H * .2 + fs * .72 : H * .425;
+    G = { L, ws, fs, lh, top, ox: (W - ws[0] * fs / 100) / 2 + (x.measureText('G').width + x.measureText('O').width * .17) * fs / 100, oy: top - fs * .33 };
+    const f = Math.round(Math.max(24, (mob ? top + lh : top) - fs * .52 - wkEnd)); if (f !== fall) wk.style.setProperty('--fall', (fall = f) + 'px');
+    x.font = `800 ${fs}px "Baloo Bhaijaan 2"`; lastP = -1; tick();
+  }
   function draw(p) {
     if (p === lastP) return; lastP = p;
-    const mob = W <= 820 || W < H, z = eio(seg(p, .03, .58)), gone = seg(p, .5, .6), D = z > 0 && z < 1 ? (mob ? 1 : Math.min(1.25, x.D)) : x.D; if (cv.width !== Math.round(W * D)) { cv.width = Math.round(W * D); cv.height = Math.round(H * D); } x.setTransform(D, 0, 0, D, 0, 0); x.clearRect(0, 0, W, H); cv.style.opacity = 1 - gone;
-    if (gone < 1) { x.globalCompositeOperation = 'source-over'; x.fillStyle = '#F3E7D3'; x.fillRect(0, 0, W, H); x.font = '800 100px "Baloo Bhaijaan 2"'; x.direction = 'ltr'; x.textAlign = 'left';
-      const L = mob ? ['GOOD', 'ENERGY'] : ['GOOD ENERGY'], ws = L.map(t => x.measureText(t).width), fs = Math.min(W * (mob ? .88 : .8) / Math.max(...ws) * 100, H * (mob ? .15 : .27)), lh = fs * .83, top = mob ? H * .2 + fs * .72 : H * .425;
-      const lx = (W - ws[0] * fs / 100) / 2, ox = lx + (x.measureText('G').width + x.measureText('O').width * .17) * fs / 100, oy = top - fs * .33, k = Math.pow(90, z);
-      x.save(); x.translate(lerp(ox, W / 2, z), lerp(oy, H / 2, z)); x.scale(k, k); x.translate(-ox, -oy); x.globalCompositeOperation = 'destination-out'; x.font = `800 ${fs}px "Baloo Bhaijaan 2"`; x.fillStyle = '#000';
-      L.forEach((t, i) => x.fillText(t, (W - ws[i] * fs / 100) / 2, top + i * lh)); x.restore();
-      const land = (mob ? top + lh : top) - fs * .52, f = Math.round(Math.max(24, land - wk.offsetTop - wk.offsetHeight * .97)); if (f !== fall) wk.style.setProperty('--fall', (fall = f) + 'px'); }
+    const z = eio(seg(p, .03, .58)), gone = seg(p, .5, .6);
+    css(cv, 'opacity', (1 - gone).toFixed(3)); css(cv, 'visibility', gone < 1 ? 'visible' : 'hidden');
+    if (gone < 1 && cv.z !== z + '/' + W + '/' + H + '/' + G.fs) { cv.z = z + '/' + W + '/' + H + '/' + G.fs; const { L, ws, fs, lh, top, ox, oy } = G, k = Math.pow(90, z);
+      x.setTransform(D, 0, 0, D, 0, 0); x.globalCompositeOperation = 'copy'; x.fillStyle = '#F3E7D3'; x.fillRect(0, 0, W, H);
+      x.translate(lerp(ox, W / 2, z), lerp(oy, H / 2, z)); x.scale(k, k); x.translate(-ox, -oy); x.globalCompositeOperation = 'destination-out'; x.fillStyle = '#000';
+      L.forEach((t, i) => x.fillText(t, (W - ws[i] * fs / 100) / 2, top + i * lh)); }
     const out = eio(seg(p, .02, .26)), back = eo(seg(p, .62, .86)), away = out * (1 - back);
-    world.style.transform = `translateY(${away * 130}%)`; tins.style.transform = `translateY(${away * 62}vh)`; world.classList.toggle('up', p > .7);
-    run.style.transform = `translateX(${lerp(-260, W * .16, eo(seg(p, .74, 1)))}px)`;
-    logo.style.opacity = 1 - seg(p, .02, .12); logo.style.visibility = p > .12 ? 'hidden' : 'visible';
-    const s1 = 1 - seg(p, .02, .12), s2 = seg(p, .74, .88); sub.style.opacity = Math.max(s1, s2); sub.style.visibility = s1 || s2 ? 'visible' : 'hidden'; sub.style.color = p > .4 ? '#F3E7D3' : '';
-    const g = eo(seg(p, .58, .8)); gh.style.opacity = g; gh.style.transform = `translateY(${(1 - g) * 70}px)`;
-    const up = eio(seg(p, .02, .24)); wk.style.transform = `translateY(${up * -62}vh) rotate(${up * 8}deg)`; wk.style.visibility = p > .24 ? 'hidden' : 'visible'; shade.style.opacity = s2; st.classList.toggle('fin', p > .4); wk.classList.toggle('still', p > .02);
-    ph.style.transform = `scale(${lerp(1.22, 1, eo(seg(p, .2, 1))).toFixed(4)})`; mk.style.display = p > .42 ? 'block' : 'none';
+    css(world, 'transform', `translateY(${(away * 130).toFixed(2)}%)`); css(tins, 'transform', `translateY(${(away * 62).toFixed(2)}vh)`); world.classList.toggle('up', p > (W <= 820 ? .6 : .7));   // phones: swapped while the hills are out of sight
+    css(run, 'transform', `translateX(${lerp(-260, W * .16, eo(seg(p, .74, 1))).toFixed(1)}px)`);
+    const s1 = 1 - seg(p, .02, .12), s2 = seg(p, .74, .88); css(logo, 'opacity', s1.toFixed(3)); css(logo, 'visibility', p > .12 ? 'hidden' : 'visible');
+    css(sub, 'opacity', Math.max(s1, s2).toFixed(3)); css(sub, 'visibility', s1 || s2 ? 'visible' : 'hidden'); css(sub, 'color', p > .4 ? '#F3E7D3' : '');
+    const g = eo(seg(p, .58, .8)); css(gh, 'opacity', g.toFixed(3)); css(gh, 'transform', `translateY(${((1 - g) * 70).toFixed(1)}px)`);
+    const up = eio(seg(p, .02, .24)); css(wk, 'transform', `translateY(${(up * -62).toFixed(2)}vh) rotate(${(up * 8).toFixed(2)}deg)`); css(wk, 'visibility', p > .24 ? 'hidden' : 'visible'); css(shade, 'opacity', s2.toFixed(3)); st.classList.toggle('fin', p > .4); wk.classList.toggle('still', p > .02);
+    css(ph, 'transform', `scale(${lerp(1.22, 1, eo(seg(p, .2, 1))).toFixed(4)})`); css(mk, 'display', p > .42 ? 'block' : 'none');
   }
-  function tick() { const r = hero.getBoundingClientRect(), d = r.height - H, p = d > 4 ? clamp(-r.top / d) : 0; document.body.classList.toggle('attop', r.bottom > 0 && p < .1); document.body.classList.toggle('inhero', r.bottom > 70); if (r.bottom > -50) draw(p); }
-  size(); addEventListener('resize', size); addEventListener('scroll', tick, { passive: true }); document.fonts.load('800 100px "Baloo Bhaijaan 2"').then(() => { lastP = -1; tick(); });
+  const flag = {}, body = (k, on) => { if (flag[k] !== on) document.body.classList.toggle(k, flag[k] = on); };
+  function tick() { const y = scrollY - top0, d = hh - H, p = d > 4 ? clamp(y / d) : 0, end = hh - y; body('attop', end > 0 && p < .1); body('inhero', end > 70); draw(end > -50 ? p : 1); }
+  size(); addEventListener('resize', size); addEventListener('scroll', tick, { passive: true }); document.fonts.load('800 100px "Baloo Bhaijaan 2"').then(() => { cv.z = ''; size(); });
 
   /* doors: hover, tap or keyboard opens one; on phones each opens as it reaches the middle */
   const doors = $$('.door'), wide = matchMedia('(min-width:821px) and (min-aspect-ratio:1/1)').matches;
@@ -781,25 +804,44 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
       const sp = document.createElement('span'); sp.textContent = w + ' '; if (hl) sp.className = 'hl'; el.appendChild(sp); }); });
   });
   const secs = $$('[data-prog]'), words = $$('#about .reveal span'), rail = document.querySelector('#why .rail'), why = document.querySelector('#why');
-  const dark = $$('[data-dark], #names');
+  const mark = document.querySelector('#top .mk'), hero = document.getElementById('top'), dark = $$('[data-dark], #names').filter(d => d !== mark);
   function setDist() { if (rail) why.style.setProperty('--dist', Math.max(0, rail.scrollWidth - innerWidth) + 'px'); }
   addEventListener('resize', setDist); setDist(); addEventListener('load', setDist);
+  /* Scrolling only reads scrollY: section positions are measured once and again only when the page size changes.
+     Each moving part gets its own --p, held still outside the stretch where it really moves, so a scroll step
+     restyles one or two elements instead of the whole section. */
+  const num = (el, v) => parseFloat(getComputedStyle(el).getPropertyValue(v)) || 0, parts = new Map();
+  const part = (sec, q, ranges) => $$(sec + ' ' + q).forEach(el => { const k = document.querySelector(sec); parts.has(k) || parts.set(k, []); parts.get(k).push({ el, r: ranges(el), v: null }); });
+  part('#names', '.intro', () => [[.59, .71]]);
+  part('#names', '.tag', el => { const a = num(el, '--a'); return [[a, a + .25], [.4 + a * .2, .512 + a * .2], [.6, .8]]; });
+  part('#names', '.answer', () => [[.62, .79]]);
+  part('#names', '.trio div', el => { const q = num(el, '--b'); return [[q, q + .125]]; });
+  part('#names', '.qlink', () => [[.9, .984]]);
+  part('#about', '.ghost-word', () => [[0, 1]]);
+  part('#about', '.disc', () => [[0, .667]]);
+  part('#about', '.stem', () => [[0, .77]]);
+  part('#about', '.lv', el => { const t = num(el, '--t'); return [[t / 1.3, (t + .2) / 1.3]]; });
+  part('#about', '.atin', () => [[0, .25]]);
+  const hold = (p, r) => { let best = 0; for (const [a, z] of r) { if (p >= a && p <= z) return p; if (p > z) best = Math.max(best, z); } return best; };
+  const about = document.getElementById('about'), quiz = document.getElementById('quiz'), navEl = document.querySelector('.nav');
+  const pos = new Map(), all = new Set([...secs, ...dark, quiz, hero]); let nv = '', lit0 = -1;
+  function measure() { const y = scrollY; all.forEach(el => { const r = el.getBoundingClientRect(), pin = el.querySelector(':scope > .pin, :scope > .wrap'); pos.set(el, { top: r.top + y, h: r.height, pin: pin ? pin.offsetHeight : innerHeight }); }); tick(); }
   function tick() {
-    const H = innerHeight;
+    const H = innerHeight, y = scrollY, at = el => { const m = pos.get(el); return m.top - y < 50 && m.top + m.h - y > 50; };
     secs.forEach(sec => {
-      const r = sec.getBoundingClientRect(); if (r.bottom < -H || r.top > 2 * H) return;
-      const p = sec.dataset.prog === 'sticky' ? (r.height - H > 0 ? -r.top / (r.height - H) : 0) : (H - r.top) / (r.height + H * .4);
-      sec.style.setProperty('--p', Math.max(0, Math.min(1, p)).toFixed(4));
+      const m = pos.get(sec), top = m.top - y; if (top + m.h < -H || top > 2 * H) return;
+      const p = Math.max(0, Math.min(1, sec.dataset.prog === 'sticky' ? (m.h - m.pin > 0 ? -top / (m.h - m.pin) : 0) : (H - top) / (m.h + H * .4)));
+      (parts.get(sec) || []).forEach(q => { const v = hold(p, q.r).toFixed(4); if (v !== q.v) q.el.style.setProperty('--p', q.v = v); });
+      if (sec === about && words.length) {
+        const n = words.length, lit = RMp ? n : Math.round(Math.max(0, Math.min(1, p * 1.35 - .08)) * n);
+        if (lit !== lit0) { words.forEach((w, i) => w.classList.toggle('on', i < lit)); lit0 = lit; }
+      }
     });
-    if (words.length) {
-      const p = +getComputedStyle(document.getElementById('about')).getPropertyValue('--p') || 0, n = words.length;
-      const lit = RMp ? n : Math.round(Math.max(0, Math.min(1, p * 1.35 - .08)) * n);
-      words.forEach((w, i) => w.classList.toggle('on', i < lit));
-    }
-    window.__navDark = dark.some(d => { const r = d.getBoundingClientRect(); return r.top < 50 && r.bottom > 50; });
-    document.body.classList.toggle('dark', window.__navDark);
-    const qb = document.getElementById('quiz').getBoundingClientRect(); document.body.style.setProperty('--nv', window.__navDark ? '#0F3D2E' : qb.top < 50 && qb.bottom > 50 ? '#FFDCD6' : '#F3E7D3');
+    const dk = dark.some(at) || (mark.style.display === 'block' && at(hero)), c = dk ? '#0F3D2E' : at(quiz) ? '#FFDCD6' : '#F3E7D3';
+    if (dk !== window.__navDark) document.body.classList.toggle('dark', window.__navDark = dk);
+    if (c !== nv) navEl.style.setProperty('--nv', nv = c);
   }
+  measure(); new ResizeObserver(measure).observe(document.body); addEventListener('load', measure);
   addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick();
   
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .2 });
@@ -820,9 +862,10 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
   document.addEventListener('click', e => { if (!e.target.closest('.nav')) close(); });
   addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   // the floating button shows during the story and steps aside once the products are near
-  function fabTick() { const r = document.getElementById('quiz').getBoundingClientRect(), H = innerHeight;
-    fab.classList.toggle('hide', document.getElementById('names').getBoundingClientRect().top > H * .4 || r.top < H * 1.1); }
-  addEventListener('scroll', fabTick, { passive: true }); addEventListener('resize', fabTick); fabTick();
+  let a = 0, z = 0, was; const Q = document.getElementById('quiz'), N = document.getElementById('names');
+  function fabTick() { const H = innerHeight, y = scrollY, h = a - y > H * .4 || z - y < H * 1.1; if (h !== was) fab.classList.toggle('hide', was = h); }
+  new ResizeObserver(() => { a = N.getBoundingClientRect().top + scrollY; z = Q.getBoundingClientRect().top + scrollY; fabTick(); }).observe(document.body);
+  addEventListener('scroll', fabTick, { passive: true });
 })();
 /* ---- smooth wheel scrolling (Lenis-style, written here: no outside script) ----
    Mouse wheels jump ~100px per notch; this eases the page toward the wheel target
@@ -830,7 +873,7 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || matchMedia('(hover: none)').matches) return;
   const root = document.documentElement; root.style.scrollBehavior = 'auto';
-  let target = scrollY, cur = scrollY, running = false, lastT = 0;
+  let target = scrollY, cur = scrollY, running = false, lastT = 0, pad = -1e4;
   const max = () => root.scrollHeight - innerHeight;
   function step(t) {
     const dt = lastT ? Math.min(.05, (t - lastT) / 1000) : 1 / 60; lastT = t;
@@ -844,7 +887,8 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
   addEventListener('wheel', e => {
     if (e.ctrlKey) return;                                          // keep pinch / ctrl-zoom
     if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;            // sideways swipes (card row)
-    if (e.deltaMode === 0 && Math.abs(e.deltaY) < 50) { stop(); return; }   // touchpads are already smooth
+    // a mouse wheel moves in whole notches; anything else is a touchpad, already smooth, and stays native for the whole swipe
+    const now = performance.now(); if (e.deltaMode === 0 && (Math.abs(e.deltaY) < 50 || (e.wheelDeltaY || 0) % 120 || now - pad < 160)) { pad = now; stop(); return; }
     e.preventDefault();
     const d = e.deltaMode === 1 ? e.deltaY * 40 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
     target = Math.max(0, Math.min(max(), (running ? target : scrollY) + d));
