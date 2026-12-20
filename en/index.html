@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mossy Matcha | Premium Japanese matcha</title>
+<link rel="icon" href="../assets/logo.webp">
+<meta name="description" content="Mossy Matcha: premium Japanese matcha in three characters, Cloud, Grove and Wild. Find the matcha that suits your taste.">
+<meta name="theme-color" content="#0F3D2E">
+<link rel="canonical" href="https://store.mossymatcha.com/en/">
+<link rel="alternate" hreflang="ar" href="https://store.mossymatcha.com/">
+<link rel="alternate" hreflang="en" href="https://store.mossymatcha.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://store.mossymatcha.com/">
+<meta property="og:title" content="Mossy Matcha | Premium Japanese matcha">
+<meta property="og:site_name" content="Mossy Matcha">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Smooth, balanced or rich? Find the matcha that suits your taste.">
+<meta property="og:image" content="https://store.mossymatcha.com/assets/share.jpg">
+<meta property="og:url" content="https://store.mossymatcha.com/en/">
+<!-- Same fonts as Mossy-Matcha-Site-B.html. For production, self-host these files instead of Google Fonts. -->
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+:root{--forest:#0F3D2E;--moss:#6B8F3E;--lime:#A7C957;--coral:#FF7F7A;--cream:#F3E7D3;--pink:#FFBDBD;
+  --u:min(100vw / 1440, 100vh / 900);--n:min(100vw / 1440, 100vh / 900);--E:45vh;--S:55vh}
+*{box-sizing:border-box;margin:0;padding:0}a{color:inherit;text-decoration:none}button{border:0;background:none;font:inherit;color:inherit}
+html{scroll-behavior:smooth}body{overflow-x:hidden;background:var(--cream);color:var(--forest);font-family:'Noto Kufi Arabic',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.big{font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;line-height:.86;letter-spacing:-.01em;white-space:nowrap;direction:ltr}
+.script{font-family:'Kaushan Script',cursive}
+
+#grain{position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.big[data-t]{isolation:isolate}
+.big[data-t]::before{content:attr(data-t);position:absolute;left:.045em;top:.05em;color:transparent;-webkit-text-stroke:max(1.5px,.012em) currentColor;opacity:.32;z-index:-1}
+.rvb{opacity:0;transform:translateY(calc(34*var(--u)));filter:blur(6px);transition:opacity .5s ease,transform .6s ease,filter .5s ease}
+.vis .rvb{opacity:1;transform:none;filter:none;transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform 1s cubic-bezier(.22,.61,.36,1),filter .9s ease}
+.vis .rvb:nth-child(2){transition-delay:.08s}.vis .rvb:nth-child(3){transition-delay:.18s}.vis .rvb:nth-child(4){transition-delay:.26s}.vis .rvb:nth-child(5){transition-delay:.34s}
+.meter{display:flex;justify-content:space-between;align-items:center;font-size:calc(12.5*var(--u));margin-top:calc(6*var(--u))}
+.bars{display:inline-flex;gap:calc(4*var(--u))}.bars i{width:calc(22*var(--u));height:calc(8*var(--u));border-radius:9px;background:#E8E0D2}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:0;inset-inline:0;height:calc(84*var(--n));min-height:60px;display:flex;align-items:center;padding:0 calc(42*var(--n));z-index:50;pointer-events:none}
+.nav>*{pointer-events:auto}.nav .logo img{height:max(36px,calc(52*var(--n)));display:block}
+.nav .right{margin-inline-start:auto;display:flex;align-items:center;gap:max(14px,calc(26*var(--n)))}
+.nav .lnk{font-weight:500;font-size:max(12px,calc(15*var(--n)))}
+.nav .pill{background:var(--forest);color:var(--cream);border-radius:99px;height:max(30px,calc(36*var(--n)));padding:0 max(14px,calc(22*var(--n)));display:inline-flex;align-items:center;font-size:max(12px,calc(14*var(--n)));font-weight:700}
+.ico{width:max(22px,calc(26*var(--n)));height:max(22px,calc(26*var(--n)))}.ico svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+body.dark .nav{color:var(--cream)}body.dark .nav .pill{background:var(--cream);color:var(--forest)}
+
+/* ---------- sections ---------- */
+.sec{position:relative;z-index:1}
+#s1{height:calc(100vh + var(--E))}#s2,#s3,#s4{height:100vh;overflow:hidden}#s5{height:calc(100vh + var(--S))}
+.stage{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden}
+.frame{position:absolute;left:50%;top:50%;width:calc(1440*var(--u));height:calc(900*var(--u));transform:translate(-50%,-50%)}
+.frame>*{position:absolute}
+#hero-text{position:absolute;inset:0 0 auto 0;height:100vh;z-index:6}
+.crumb{display:flex;gap:calc(12*var(--u));align-items:center;font-weight:500;font-size:calc(15*var(--u))}.crumb i{width:calc(7*var(--u));height:calc(7*var(--u));border-left:1.4px solid;border-bottom:1.4px solid;transform:rotate(45deg);opacity:.8}.crumb b{font-weight:400;opacity:.65}
+.copy{font-size:calc(16*var(--u));line-height:1.75;width:calc(300*var(--u));opacity:.85}
+.cta{display:flex;gap:calc(16*var(--u));align-items:center}
+.cta .p{background:var(--forest);color:var(--cream);height:calc(52*var(--u));padding:0 calc(34*var(--u));border-radius:99px;display:inline-flex;align-items:center;font-weight:700;font-size:calc(16*var(--u))}
+.cta .c{width:calc(50*var(--u));height:calc(50*var(--u));border-radius:50%;border:1.4px solid currentColor;display:inline-grid;place-items:center}
+.cta .c svg{width:42%;height:42%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tagpill{background:var(--lime);color:var(--forest);border-radius:99px;padding:calc(6*var(--u)) calc(16*var(--u));font-weight:800;font-size:calc(13*var(--u));letter-spacing:.14em;direction:ltr;font-family:system-ui,sans-serif}
+.rv{opacity:0;transform:translateY(calc(26*var(--u)))}.go .rv{opacity:1;transform:none;transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1)}
+.dark-text{color:var(--cream)}.dark-text .cta .p{background:var(--cream);color:var(--forest)}
+
+/* ---------- shop ---------- */
+#shop{position:absolute;inset:0;z-index:3;opacity:0;pointer-events:none;background:var(--cream)}#shop.live{pointer-events:auto}
+#f4{--u:var(--n)}
+.bz{opacity:0;filter:blur(12px);transform:translateY(calc(10*var(--u))) scale(.985);transition:opacity .3s ease-in,filter .3s ease-in,transform .3s ease-in}
+.in .bz{opacity:1;filter:blur(0);transform:none;transition:opacity .45s cubic-bezier(.22,.61,.36,1) var(--d,0s),filter .45s cubic-bezier(.22,.61,.36,1) var(--d,0s),transform .55s cubic-bezier(.22,.61,.36,1) var(--d,0s)}
+.head{left:0;right:0;top:calc(70*var(--u));text-align:center;font-size:calc(86*var(--u))}
+.head .wd{display:inline-block}.head .l2{display:block;color:var(--moss)}
+.sub{left:0;right:0;margin:auto;text-align:center;top:calc(250*var(--u));font-size:calc(20*var(--u));font-weight:700;white-space:nowrap}
+.swoosh{left:calc(860*var(--u));top:calc(60*var(--u));width:calc(500*var(--u));height:calc(210*var(--u));overflow:visible}
+.swoosh .ln{fill:none;stroke:var(--forest);stroke-width:1.4;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .25s ease-in}
+.in .swoosh .ln{stroke-dashoffset:0;transition:stroke-dashoffset .6s cubic-bezier(.3,.6,.3,1) .4s}
+.swoosh .st{fill:var(--coral);transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .2s ease-in}
+.in .swoosh .st{transform:scale(1);transition:transform .45s cubic-bezier(.34,1.56,.64,1) var(--d)}
+.quiz{left:0;right:0;top:calc(300*var(--u));justify-content:center}
+.cards{left:0;right:0;top:calc(380*var(--u));display:flex;justify-content:center;gap:calc(28*var(--u))}
+.card{width:calc(300*var(--u));background:rgba(255,255,255,.82);border-radius:calc(18*var(--u));padding:calc(16*var(--u));box-shadow:0 10px 30px rgba(15,61,46,.09)}
+.card .ph{border-radius:calc(12*var(--u));overflow:hidden;aspect-ratio:1;height:calc(250*var(--u));width:100%}.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card h5{font-size:calc(24*var(--u));margin-top:calc(10*var(--u));display:flex;justify-content:space-between;align-items:baseline}
+.card h5 .script{font-weight:400}.card h5 small{font-family:'Noto Kufi Arabic';font-size:calc(14*var(--u));color:var(--moss)}
+.card p{font-size:calc(14*var(--u));margin-top:calc(4*var(--u));opacity:.8}
+.card .row{display:flex;gap:calc(8*var(--u));margin-top:calc(12*var(--u))}
+.card .row a{flex:1;height:calc(38*var(--u));border-radius:99px;border:1px solid var(--forest);display:grid;place-items:center;font-size:calc(13*var(--u));font-weight:700}
+.card .row a:first-child{background:var(--forest);color:var(--cream)}
+.note{left:0;right:0;bottom:calc(26*var(--u));text-align:center;font-size:calc(12*var(--u));opacity:.6}
+
+/* ---------- phones / portrait ---------- */
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  :root{--u:min(100vw / 390, 100vh / 844)}
+  .frame{width:calc(390*var(--u));height:100vh;left:50%;top:0;transform:translateX(-50%)}
+  #f4{--u:min(100vw / 390, 100vh / 844)}
+  .head{font-size:calc(54*var(--u));top:calc(86*var(--u))}
+  .sub{top:calc(200*var(--u));white-space:normal;width:calc(330*var(--u));font-size:calc(15*var(--u))}
+  .quiz{top:calc(268*var(--u))}
+  .swoosh{left:calc(240*var(--u));top:calc(60*var(--u));width:calc(160*var(--u));height:calc(70*var(--u))}
+  .cards{top:calc(345*var(--u));justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc(20*var(--u)) calc(16*var(--u));scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  .card{flex:0 0 calc(250*var(--u));scroll-snap-align:center}.card .ph{height:calc(205*var(--u))}
+  .cards{gap:calc(36*var(--u));padding-inline:calc(70*var(--u))}
+  .card .ph .gl{width:calc(175*var(--u));height:calc(175*var(--u))}.card .ph img{height:calc(170*var(--u))}
+  .note{bottom:calc(20*var(--u))}
+}
+
+/* ---- cards v2: tins stand free on the page, no box ---- */
+.cards{gap:calc(120*var(--u));top:calc(372*var(--u))}
+.card{background:none;box-shadow:none;padding:0;width:calc(270*var(--u));text-align:center;--g:#DCE9B5}
+.card[data-k=cloud]{--g:#FFD3CF}.card[data-k=grove]{--g:#D9E8A6}.card[data-k=wild]{--g:#CFE0B4}
+.card::after{display:none}
+.in .card.bz{transform:none}
+.in .card.bz.hov{background:none;box-shadow:none}
+.card .ph{overflow:visible;border-radius:0;aspect-ratio:auto;width:100%;height:calc(250*var(--u));display:grid;place-items:center;position:relative}
+.card .ph .gl{position:absolute;left:50%;top:50%;width:calc(215*var(--u));height:calc(215*var(--u));border-radius:50%;background:var(--g);
+  transform:translate(-50%,-50%) scale(var(--gs,1));transition:transform .7s cubic-bezier(.34,1.4,.64,1)}
+.card .ph .gl::after{content:'';position:absolute;width:24%;height:24%;border-radius:50%;background:var(--coral);right:4%;top:2%;transition:transform .6s cubic-bezier(.34,1.56,.64,1)}
+.card .ph .sh{position:absolute;left:50%;bottom:calc(6*var(--u));width:calc(170*var(--u));height:calc(22*var(--u));border-radius:50%;
+  background:radial-gradient(closest-side,rgba(15,61,46,.32),rgba(15,61,46,0));transform:translateX(-50%) scale(var(--ss,1));transition:transform .5s,opacity .5s}
+.card .ph img{position:relative;width:auto;height:calc(205*var(--u));object-fit:contain;
+  transform:perspective(700px) translateY(var(--ly,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(var(--rz,0deg));
+  transition:transform .7s cubic-bezier(.34,1.4,.64,1)}
+.card.hov .ph img{--ly:calc(-16*var(--u));--rz:-3deg;transform:perspective(700px) translateY(var(--ly)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) rotate(var(--rz));transition:transform .25s ease-out}
+.card.hov{--gs:1.12;--ss:.72}
+.card.hov .ph .gl::after{transform:translate(18%,-14%) scale(1.15)}
+.card h5{flex-direction:column;align-items:center;gap:calc(2*var(--u));margin-top:calc(14*var(--u))}
+.card h5 .script{font-size:calc(34*var(--u))}
+.card .meter{max-width:calc(220*var(--u));margin-inline:auto}
+.card .row{max-width:calc(240*var(--u));margin-inline:auto}
+
+/* ---- reorder: shop is its own section after the market names ---- */
+#s5{height:0}
+#shop{position:relative;inset:auto;opacity:1;pointer-events:auto;height:100vh;height:100dvh;min-height:620px;overflow:hidden;z-index:auto;
+  background:radial-gradient(60% 45% at 12% 100%,#DCE9B5 0,rgba(220,233,181,0) 70%),radial-gradient(45% 40% at 92% 95%,#FFD3CF 0,rgba(255,211,207,0) 70%),var(--cream)}
+#shop .frame{position:absolute}
+button.ico{background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.menu-btn path{transition:transform .35s cubic-bezier(.22,.61,.36,1),opacity .2s;transform-box:fill-box;transform-origin:center}
+.nav.open .menu-btn .m1{transform:translateY(5.5px) rotate(45deg)}.nav.open .menu-btn .m2{opacity:0}.nav.open .menu-btn .m3{transform:translateY(-5.5px) rotate(-45deg)}
+.menu{position:absolute;top:calc(100% - 6px);inset-inline-end:calc(42*var(--n));min-width:250px;background:var(--cream);color:var(--forest);border-radius:22px;padding:10px;
+  box-shadow:0 24px 60px rgba(15,61,46,.22);display:grid;gap:2px;opacity:0;transform:translateY(-8px) scale(.98);transform-origin:top left;pointer-events:none;transition:opacity .25s,transform .3s cubic-bezier(.22,.61,.36,1)}
+.nav.open .menu{opacity:1;transform:none;pointer-events:auto}
+.menu a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:12px 14px;border-radius:14px;font-weight:700;font-size:15px}
+.menu a small{font-weight:500;font-size:12px;opacity:.55;direction:ltr}
+.menu a:hover{background:rgba(167,201,87,.25)}
+.menu a.pill{justify-content:center;background:var(--forest);color:var(--cream);margin-top:6px;height:auto}
+body.dark .nav .menu a.pill{background:var(--forest);color:var(--cream)}
+.fab{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));z-index:40;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:99px;
+  background:var(--coral);color:var(--forest);font-weight:800;font-size:15px;box-shadow:0 12px 30px rgba(15,61,46,.25);
+  transform:translate(-50%,0);transition:transform .45s cubic-bezier(.22,.61,.36,1),opacity .3s;opacity:1}
+.fab svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.fab.hide{transform:translate(-50%,140%);opacity:0;pointer-events:none}
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  .nav .right{gap:12px}
+  .menu{inset-inline:12px;min-width:0}
+  .fab{height:44px;font-size:14px}
+  #shop .note{display:none}
+}
+
+/* ---- quiz callout ---- */
+#quiz{background:#FFDCD6;padding:16vh 6vw;overflow:hidden}
+#quiz .qwrap{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center}
+#quiz .h2 b{color:var(--coral);-webkit-text-stroke:0}
+#quiz .h2{font-family:'Noto Kufi Arabic';font-size:clamp(34px,4.4vw,70px);line-height:1.25}
+#quiz p{max-width:30em;line-height:1.9;opacity:.85}
+#quiz .steps{list-style:none;padding:0;margin:1.6em 0 2em;display:grid;gap:.8em}
+#quiz .steps li{display:flex;align-items:center;gap:.8em;font-weight:700}
+#quiz .steps i{font-style:normal;width:2em;height:2em;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--cream);font-family:'Baloo Bhaijaan 2';font-weight:800}
+#quiz .big-btn{height:3.6em;padding:0 2.4em;font-size:1.1em;background:var(--coral);color:var(--forest);box-shadow:0 14px 30px rgba(255,127,122,.45)}
+#quiz .qcard{background:var(--cream);border-radius:32px;padding:2em;box-shadow:0 30px 70px rgba(15,61,46,.18);transform:rotate(-2deg);max-width:420px;justify-self:center;width:100%}
+#quiz .qcard.on{transform:rotate(-2deg)}
+#quiz .qtop{display:flex;justify-content:space-between;align-items:center;font-size:.85em;opacity:.7}
+#quiz .dots{display:flex;gap:6px}#quiz .dots i{width:22px;height:6px;border-radius:9px;background:var(--forest)}#quiz .dots i.on{background:var(--coral)}
+#quiz .qcard h3{font-size:1.5em;font-weight:800;margin:.7em 0 .8em}
+#quiz .opt{border:1.5px solid rgba(15,61,46,.2);border-radius:16px;padding:.9em 1.1em;margin-bottom:.6em;font-weight:700;position:relative;animation:qpick 7.5s infinite;animation-delay:calc(var(--k) * 2.5s)}
+@keyframes qpick{0%,4%{background:transparent;border-color:rgba(15,61,46,.2)}8%,30%{background:var(--lime);border-color:var(--lime)}34%,100%{background:transparent;border-color:rgba(15,61,46,.2)}}
+#quiz .res{display:flex;align-items:center;gap:1em;margin-top:1.2em;background:var(--forest);color:var(--cream);border-radius:18px;padding:.8em 1.1em}
+#quiz .res img{width:54px;height:auto;animation:qbob 3s ease-in-out infinite}
+#quiz .res span{font-weight:800;display:grid}#quiz .res small{font-weight:500;opacity:.7}
+@keyframes qbob{50%{transform:translateY(-6px) rotate(-4deg)}}
+
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  #quiz{padding:12vh 7vw}
+  #quiz .qwrap{grid-template-columns:1fr;gap:8vh}
+  #quiz .big-btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){#quiz .opt,#quiz .res img{animation:none}}
+
+@media (max-width:520px){.nav .lnk[href="#names"]{display:none}.nav .lnk{font-size:13px}.nav .pill{padding:0 12px;font-size:12px}.nav .logo img{height:32px}}
+/* ---- «محتار؟» buttons ---- */
+[data-p=b-cta]{width:calc(560*var(--u));flex-wrap:nowrap}.cta .c{flex:none}.cta .p,.cta .g{white-space:nowrap}
+.cta .g{height:calc(52*var(--u));padding:0 calc(26*var(--u));border-radius:99px;display:inline-flex;align-items:center;font-weight:700;font-size:calc(16*var(--u));border:1.4px solid currentColor;transition:background .25s,color .25s}
+.cta .g:hover{background:var(--forest);color:var(--cream)}
+.dark-text .cta .g:hover{background:var(--cream);color:var(--forest)}
+.fab{display:inline-flex;gap:6px;height:auto;padding:6px;background:rgba(243,231,211,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--forest)}
+.fab a{height:42px;padding:0 20px;border-radius:99px;display:inline-flex;align-items:center;font-weight:800;font-size:15px;white-space:nowrap}
+.fab .f1{background:var(--forest);color:var(--cream)}.fab .f2{background:var(--coral);color:var(--forest)}
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  .cta .c{display:none}
+  [data-p=b-cta]{width:calc(330*var(--u));flex-wrap:wrap}
+  .cta{flex-wrap:wrap;gap:calc(10*var(--u))}
+  .cta .p,.cta .g{height:calc(46*var(--u));padding:0 calc(20*var(--u));font-size:calc(14*var(--u))}
+  .fab a{height:40px;padding:0 16px;font-size:14px}
+}
+
+/* ---- nav links as soft coloured pills ---- */
+.nav .lnk{height:max(30px,calc(36*var(--n)));padding:0 max(14px,calc(18*var(--n)));border-radius:99px;display:inline-flex;align-items:center;font-weight:700;transition:transform .25s,box-shadow .25s}
+.nav .lnk[href="#names"]{background:#FFD3CF;color:var(--forest)}
+.nav .lnk[href="#products"]{background:var(--lime);color:var(--forest)}
+.nav .lnk:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(15,61,46,.15)}
+@media (max-width:520px){.nav .lnk{padding:0 10px;font-size:12px}}
+
+/* ---- product cards: clearer taste + bitterness, one button ---- */
+.card .meter{font-size:calc(14.5*var(--u));margin-top:calc(7*var(--u))}
+.card .meter span b{font-weight:800}
+.card .row a{height:calc(44*var(--u));font-size:calc(15*var(--u))}
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  #shop{height:max(100dvh,calc(920*var(--u)))}
+  .cards{top:calc(322*var(--u));padding-top:calc(26*var(--u))}
+}
+
+/* ---- taste levels: one continuous bar out of 10 ---- */
+.bars.lv{display:block;flex:none;width:calc(78*var(--u));height:calc(9*var(--u));border-radius:99px;background:rgba(15,61,46,.14);overflow:hidden}
+.bars.lv i{display:block;height:100%;border-radius:99px}
+.cards{top:calc(368*var(--u))}.card .ph{height:calc(228*var(--u))}
+.card .meter span{white-space:nowrap}
+.card .meter{max-width:none;gap:calc(14*var(--u))}
+/* ---- phones and narrow windows: products stacked, nothing to swipe, no clipped edges ---- */
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  #f4{--u:min(100vw / 390, 1.3px)}
+  #shop{height:auto;min-height:0;padding:100px 0 64px}
+  #shop .frame{position:relative;left:auto;top:auto;transform:none;width:100%;height:auto}
+  #f4>*{position:relative;inset:auto;left:auto;right:auto;top:auto;margin-inline:auto}
+  #shop .swoosh{display:none}
+  #shop .sub{margin-top:calc(16*var(--u))}#shop .quiz{margin-top:calc(18*var(--u))}
+  #shop .cards{flex-direction:column;align-items:center;overflow:visible;padding:0 calc(20*var(--u));gap:calc(54*var(--u));margin-top:calc(48*var(--u))}
+  #shop .card{display:grid;grid-template-columns:calc(168*var(--u)) calc(166*var(--u));column-gap:calc(16*var(--u));align-content:center;width:auto;flex:none;text-align:start}
+  #shop .card>*{grid-column:2}
+  #shop .card .ph{grid-column:1;grid-row:1 / span 7;align-self:center;height:calc(200*var(--u))}
+  #shop .card:nth-child(even){grid-template-columns:calc(166*var(--u)) calc(168*var(--u))}
+  #shop .card:nth-child(even)>*{grid-column:1}#shop .card:nth-child(even) .ph{grid-column:2}
+  #shop .card .ph .gl{width:calc(166*var(--u));height:calc(166*var(--u))}#shop .card .ph img{height:calc(166*var(--u))}
+  #shop .card .ph .sh{width:calc(140*var(--u));bottom:calc(8*var(--u))}
+  #shop .card h5{align-items:flex-start;margin-top:0}
+  #shop .card .meter{display:grid;gap:calc(5*var(--u));max-width:none;margin-inline:0;font-size:calc(12.8*var(--u))}
+  #shop .card .meter{width:100%;grid-template-columns:100%}#shop .bars.lv{width:100%}
+  #shop .card .row{max-width:none;margin-inline:0}
+}
+
+/* ---- tablets and half-width windows: all three side by side ---- */
+@media (min-width:600px) and (max-width:820px),(min-width:600px) and (max-aspect-ratio:1/1){
+  #f4{--u:min(100vw / 720, 1.35px)}
+  #shop .cards{flex-direction:row;justify-content:center;align-items:flex-start;gap:calc(34*var(--u));margin-top:calc(34*var(--u))}
+  #shop .card,#shop .card:nth-child(even){display:block;width:calc(196*var(--u));text-align:center}
+  #shop .card h5{align-items:center;margin-top:calc(10*var(--u))}
+  #shop .card .meter{text-align:start;font-size:calc(14.5*var(--u));margin-top:calc(10*var(--u))}
+  #shop .card .row{margin-top:calc(18*var(--u))}
+}
+
+/* ================= after the film: brand story, market names, why Mossy, FAQ, footer ================= */
+.post{position:relative;z-index:5;background:var(--cream);color:var(--forest);font-size:clamp(15px,1.15vw,18px)}
+.post *{box-sizing:border-box}
+.eyebrow{display:inline-block;font-weight:800;font-size:.8em;letter-spacing:.14em;background:var(--lime);color:var(--forest);padding:.45em 1.2em;border-radius:99px}
+.h2{font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;line-height:1.05;font-size:clamp(40px,5.6vw,92px);margin:.35em 0 .25em}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:3.2em;padding:0 1.8em;border-radius:99px;font-weight:800;background:var(--forest);color:var(--cream);text-decoration:none;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}.btn.ghost{background:none;color:inherit;border:1.5px solid currentColor}
+
+/* -- 1 · What is Mossy (word-by-word reveal) -- */
+#about{position:relative;height:240vh}
+#about .wrap{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;gap:5vw;align-items:center;align-content:center;padding:0 max(6vw,calc((100vw - 1300px)/2))}
+#about .ghost-word{position:absolute;inset-inline:0;top:8vh;z-index:-1;font-family:'Baloo Bhaijaan 2';font-weight:800;font-size:22vw;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(107,143,62,.18);white-space:nowrap;direction:ltr;
+  transform:translateX(calc((var(--p,0) - .5) * -30vw));pointer-events:none}
+#about .reveal{font-size:clamp(19px,1.75vw,30px);font-weight:700;line-height:1.85;max-width:30em}
+#about .h2{font-size:clamp(38px,4.4vw,76px)}
+#about .reveal span{opacity:.14;transition:opacity .25s linear}
+#about .reveal span.on{opacity:1}
+#about .reveal span.hl{color:var(--moss)}
+#about .art{position:relative;aspect-ratio:1;max-width:min(480px,62vh);width:100%;justify-self:center}
+#about .art .disc{position:absolute;inset:6%;border-radius:50%;background:#E3EDBE;transform:scale(calc(.75 + min(1, var(--p,0) * 1.5) * .25))}
+#about .art svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#about .art .stem{fill:none;stroke:var(--forest);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - min(1, var(--p,0) * 1.3))}
+#about .art .lv{transform-box:fill-box;transform-origin:bottom center;transform:scale(clamp(0, calc((var(--p,0) * 1.3 - var(--t)) * 5), 1))}
+#about .art .atin{position:absolute;width:36%;left:32%;bottom:7%;transform:translateY(calc((1 - min(1, var(--p,0) * 4)) * 40%)) rotate(-4deg);opacity:min(1, calc(var(--p,0) * 5));filter:drop-shadow(0 18px 18px rgba(15,61,46,.25))}
+
+/* -- 2 · Market names (sticky, scroll-driven) -- */
+/* -- 3 · Why Mossy (pinned horizontal rail on desktop) -- */
+#why{height:400vh;background:#FBEFE4}
+#why .pin{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+#why .top{padding:0 6vw;display:flex;justify-content:space-between;align-items:end;gap:4vw;flex-wrap:wrap}
+#why .top p{max-width:22em;opacity:.75}
+#why .bar{height:4px;margin:2.2em 6vw 0;background:rgba(15,61,46,.12);border-radius:9px;overflow:hidden}
+#why .bar i{display:block;height:100%;width:calc(var(--p,0) * 100%);background:var(--coral);margin-inline-start:0}
+#why .rail{display:flex;gap:3vw;padding:2.4em 6vw 0;width:max-content;transform:translateX(calc(var(--p,0) * var(--dist,0px)))}
+.pt{width:min(560px,42vw);min-height:min(400px,52vh);border-radius:34px;padding:2.4em;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;
+  background:var(--bg);color:var(--fg,var(--forest));transition:transform .5s cubic-bezier(.34,1.4,.64,1)}
+.pt:hover{transform:translateY(-8px) rotate(-.6deg)}
+.pt .num{position:absolute;top:.15em;inset-inline-end:.35em;font-family:'Baloo Bhaijaan 2';font-weight:800;font-size:9em;line-height:1;color:transparent;-webkit-text-stroke:2px currentColor;opacity:.22;direction:ltr}
+.pt h3{font-size:clamp(24px,2.2vw,36px);font-weight:800;margin:0 0 .4em}
+.pt p{opacity:.85;line-height:1.8;margin:0}
+.pt .ill{position:absolute;top:2em;inset-inline-start:2.2em;height:42%;display:flex;align-items:flex-end;gap:.6em}
+.pt .ill img{height:100%;filter:drop-shadow(0 10px 10px rgba(15,61,46,.2));transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.pt:hover .ill img:nth-child(1){transform:translateY(-10px) rotate(-6deg)}.pt:hover .ill img:nth-child(2){transform:translateY(-16px)}.pt:hover .ill img:nth-child(3){transform:translateY(-10px) rotate(6deg)}
+.pt .ill svg{height:100%;width:auto;overflow:visible}
+.pt .q{font-family:'Baloo Bhaijaan 2';font-weight:800;font-size:7em;line-height:.8;color:var(--coral)}
+.pt .mtr{display:grid;gap:.7em;width:13em}.pt .mtr span{display:block;height:12px;border-radius:9px;background:rgba(15,61,46,.12);overflow:hidden}
+.pt .mtr span i{display:block;height:100%;width:var(--w);background:var(--c,var(--forest));border-radius:9px;transform-origin:right;animation:mtr 2.4s cubic-bezier(.22,.61,.36,1) infinite alternate}
+@keyframes mtr{0%{transform:scaleX(.25)}100%{transform:scaleX(1)}}
+.pt .lf{width:5.2em;height:5.2em;border-radius:0 100% 0 100%;background:var(--lime);transform:rotate(-20deg);box-shadow:3.4em 1em 0 -1.2em var(--moss)}
+.pt .ar{margin-top:1.2em;align-self:flex-start}
+
+/* -- 4 · FAQ -- */
+#faq{padding:16vh 6vw;max-width:1100px;margin:auto;background:none}
+#faq .h2{text-align:center}
+.qa{border-bottom:1.5px solid rgba(15,61,46,.15)}
+.qa button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1em;width:100%;padding:1.3em 0;font-weight:800;font-size:1.15em}
+.qa button:focus-visible{outline:2px solid var(--coral);outline-offset:4px;border-radius:6px}
+.qa button i{flex:none;width:2em;height:2em;border-radius:50%;background:var(--lime);position:relative;transition:transform .45s cubic-bezier(.34,1.56,.64,1),background .3s}
+.qa button i::before,.qa button i::after{content:'';position:absolute;left:50%;top:50%;width:42%;height:2px;background:var(--forest);transform:translate(-50%,-50%)}
+.qa button i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .35s}
+.qa.open button i{transform:rotate(180deg);background:var(--coral)}.qa.open button i::after{transform:translate(-50%,-50%) rotate(0)}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.22,.61,.36,1)}
+.qa.open .ans{grid-template-rows:1fr}
+.qa .ans>div{overflow:hidden}.qa .ans p{margin:0 0 1.4em;opacity:.8;line-height:1.9;max-width:46em}
+
+/* -- 5 · Closing + footer -- */
+#end{background:var(--forest);color:var(--cream);padding:14vh 0 0;overflow:hidden;text-align:center;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:flex-end}
+#end>.eyebrow{align-self:center}
+#end .h2{color:var(--cream)}
+#end .acts{display:flex;gap:1em;justify-content:center;flex-wrap:wrap;margin:1.6em 0 10vh}
+#end .acts .btn{background:var(--lime);color:var(--forest)}#end .acts .btn.ghost{background:none;color:var(--cream)}
+.marq{display:flex;white-space:nowrap;direction:ltr;font-family:'Baloo Bhaijaan 2';font-weight:800;font-size:clamp(48px,8vw,140px);line-height:1.1;color:var(--lime);border-block:1px solid rgba(243,231,211,.15);padding:.15em 0}
+.marq div{flex:none;padding-right:.6em;animation:marq 26s linear infinite}
+.marq em{font-style:normal;color:var(--coral);padding:0 .3em}
+@keyframes marq{to{transform:translateX(-100%)}}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:1.5em;flex-wrap:wrap;padding:2.2em 6vw;font-size:.9em}
+.foot img{height:44px;filter:brightness(0) invert(.93) sepia(.2)}
+.foot nav{display:flex;gap:1.6em;flex-wrap:wrap}.foot a{color:inherit;opacity:.8;text-decoration:none}.foot a:hover{opacity:1}
+
+.rv2{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform 1s cubic-bezier(.22,.61,.36,1)}
+.rv2.on{opacity:1;transform:none}
+
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  #about{height:220vh}
+  #about .wrap{grid-template-columns:1fr;gap:2vh;padding:9vh 7vw 0;align-content:center}
+  #about .art{max-width:min(230px,30vh);order:-1}
+  #about .reveal{font-size:clamp(16px,4.3vw,20px)}
+  #about .ghost-word{font-size:34vw;top:4vh}
+  #why{height:auto}
+  #why .pin{position:relative;height:auto;padding:14vh 0 10vh}
+  #why .bar{display:none}
+  #why .rail{flex-direction:column;width:auto;transform:none;gap:18px;padding:2em 6vw 0}
+  .pt{width:100%;min-height:400px;padding:1.8em}
+  .pt .ill{height:34%;top:1.6em;gap:.3em}.pt .ill img{height:74%}
+  .pt .num{font-size:7em}
+}
+@media (prefers-reduced-motion:reduce){.marq div,.pt .mtr span i{animation:none}.rv2{opacity:1;transform:none;transition:none}#about .reveal span{opacity:1}}
+@media (prefers-reduced-motion:reduce){.card,.card *,.card::after,.card *::after{animation:none!important;transition:none!important}.in .card.bz{transform:none!important}.rv,.bz{transition:none!important}html{scroll-behavior:auto}}
+
+/* ================= v5: dive hero, doors, merged quiz ================= */
+:root{--pic:url(../assets/matcha.webp);--fh:'Baloo Bhaijaan 2','Noto Kufi Arabic',sans-serif;--fa:'Aref Ruqaa',serif;--ease:cubic-bezier(.22,.61,.36,1);--deep:#4F7028}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:fixed;top:8px;right:8px;z-index:99;background:var(--forest);color:var(--cream);padding:12px 20px;border-radius:99px;transform:translateY(-80px)}.skip:focus{transform:none}
+:is(a,button):focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:99px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 1.7em;border-radius:99px;background:var(--forest);color:var(--cream);font-weight:700;font-size:16px;white-space:nowrap;border:1.5px solid var(--forest);transition:background .2s,color .2s,transform .2s var(--ease)}
+.bt:hover{background:#1d5a44}.bt:active{transform:scale(.97)}.bt.line{background:var(--coral);border-color:var(--coral);color:var(--forest)}.bt.line:hover{background:#ff938f;border-color:#ff938f}
+.mk{position:absolute;inset:0;display:none;pointer-events:none}
+
+/* hero */
+.dive{height:330vh;position:relative;z-index:2}.dst{position:sticky;top:0;height:100vh;height:100dvh;min-height:340px;overflow:hidden;background:#1c4a24}
+.dph{position:absolute;inset:0;background:linear-gradient(rgba(8,40,28,.5),rgba(8,40,28,.1) 60%),var(--pic) 60% 60%/cover;will-change:transform}
+.dst canvas{position:absolute;inset:0;width:100%;height:100%}
+.world{position:absolute;inset:auto 0 0;height:42vh;will-change:transform}.world svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.world .run{position:absolute;left:0;bottom:7%;width:clamp(120px,15vw,230px);height:auto}
+.dtins{position:absolute;pointer-events:none;inset:auto 0 3.5vh;display:flex;justify-content:center;align-items:flex-end;will-change:transform}
+.dtins img{height:min(27vh,250px);width:auto;display:block;margin-inline:-6px;filter:drop-shadow(0 14px 12px rgba(10,35,25,.3))}.dtins img:nth-child(2){height:min(31vh,290px);z-index:1}.dtins img:first-child{transform:rotate(4deg)}.dtins img:last-child{transform:rotate(-4deg)}
+.dtop{position:absolute;inset:0;pointer-events:none;text-align:center;color:var(--forest)}.dtop a{pointer-events:auto}
+.dlogo{position:absolute;left:50%;top:calc(6vh + 6px);height:min(13vh,108px);width:auto;transform:translateX(-50%)}
+.dst h1{font-family:var(--fh);font-weight:800;line-height:.84;letter-spacing:-.02em}
+.gh{position:absolute;inset-inline:0;top:17vh;font-size:min(13vw,23vh);color:var(--cream);white-space:nowrap}
+.shade{position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 34% at 50% 52%,rgba(8,40,28,.72),transparent);opacity:0;will-change:opacity}.dsub,.gh,.dtins,.world{z-index:1}.dsub{position:absolute;inset:46vh 0 auto;display:grid;justify-items:center;gap:14px;padding:0 24px}.dsub p{font-weight:500;font-size:clamp(16px,1.3vw,20px);line-height:1.7;text-wrap:balance}.dact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.wkw{position:absolute;right:13vw;top:-21vh;height:46vh;aspect-ratio:371/900;will-change:transform;transform-origin:50% 0;z-index:2}.wkw img{height:100%;width:100%;transform:rotate(180deg);filter:drop-shadow(0 -10px 14px rgba(10,35,25,.22))}
+/* a drop swells on the tip, stretches, lets go, and lands on the letters */
+.dp{position:absolute;left:var(--x);top:97.5%;width:calc(12px*var(--s));height:calc(16px*var(--s));margin-left:-6px;border-radius:50% 50% 50% 50%/64% 64% 40% 40%;background:radial-gradient(circle at 34% 60%,#CFE08C 0 12%,#7FA23A 34%,#557A22 80%);transform-origin:50% 0;animation:drip var(--t) var(--d) infinite both cubic-bezier(.5,0,.9,.6)}
+@keyframes drip{0%{transform:translateY(-8px) scale(.1);opacity:1}46%{transform:translateY(0) scale(1,1)}58%{transform:translateY(3px) scale(.82,1.6)}86%{transform:translateY(var(--fall,11vh)) scale(.86,1.2);opacity:1}90%{transform:translateY(var(--fall,11vh)) scale(2.4,.22);opacity:.9}100%{transform:translateY(var(--fall,11vh)) scale(3.4,.1);opacity:0}}
+.still .dp{animation-play-state:paused;opacity:0}
+.nav .logo{transition:opacity .3s}body.attop .nav .logo{opacity:0;visibility:hidden}
+body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
+
+.dst.fin .dsub p{font-weight:700;text-shadow:0 1px 10px rgba(8,40,28,.8)}.dst.fin .bt:not(.line){background:var(--lime);border-color:var(--lime);color:var(--forest)}
+.facts{list-style:none;padding:0;margin:2px 0 0;display:flex;gap:8px 22px;justify-content:center;flex-wrap:wrap;font-weight:700;font-size:14.5px}.facts li{display:flex;align-items:center;gap:8px}.facts li::before{content:'';width:9px;height:9px;border-radius:100% 0 100% 0;background:var(--coral)}
+.cue{position:absolute;z-index:3;left:4vw;bottom:calc(4vh + var(--bar,0px));display:flex;align-items:center;gap:12px;min-height:48px;color:var(--cream);font-weight:700;font-size:16px;transition:opacity .3s}body:not(.attop) .cue{opacity:0;pointer-events:none}
+.cue i{width:44px;height:44px;border-radius:50%;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F3D2E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14M6 13l6 6 6-6'/%3E%3C/svg%3E") center/22px no-repeat;animation:nudge 2.4s ease-in-out infinite}@keyframes nudge{50%{transform:translateY(7px)}}
+@media (max-width:820px),(max-height:560px){.cue{display:none}}@media (max-height:740px) and (min-width:821px),(max-height:620px),(max-width:820px) and (max-height:740px){.facts{display:none}}@media (max-width:380px){.dact{flex-wrap:nowrap}.dsub{padding:0 14px}.dsub .bt{padding:0 1.15em;font-size:15px}}
+.dtop{z-index:2}
+
+/* doors */
+.doors{position:relative;z-index:2;background:var(--cream);padding:max(76px,9.4vh) 4vw 6vh;}
+.dlead{text-align:center;font-weight:500;font-size:clamp(16px,1.25vw,19px);margin:-1.6vh 24px 3vh}
+.dq{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:20px clamp(24px,4vw,64px);max-width:1280px;margin:6vh auto 0;padding:26px clamp(24px,3.6vw,56px);border-radius:34px;background:radial-gradient(circle at 12% 120%,#FFC6C2 0 130px,transparent 131px),radial-gradient(circle at 24% 130%,#FFE9E2 0 120px,transparent 121px),#FFDCD6;transition:transform .35s var(--ease),box-shadow .35s}
+.dqt{display:grid;gap:4px;font-size:clamp(15px,1.2vw,18px);line-height:1.8}.dqt b{font-family:var(--fh);font-weight:800;font-size:clamp(30px,3.3vw,48px);line-height:1.2}
+.dqi{display:flex;align-items:flex-end;direction:ltr;margin-block:-52px -26px;align-self:end}.dqi img{height:118px;width:auto;margin-inline:-5px;filter:drop-shadow(0 10px 10px rgba(15,61,46,.22));transition:transform .45s cubic-bezier(.3,1.35,.5,1)}.dqi img:nth-child(2){height:140px;z-index:1}
+.dq .bt{background:var(--coral);border-color:var(--coral);color:var(--forest);font-family:var(--fh);font-weight:800;font-size:19px;min-height:58px}
+.dq:hover .dqi img{transform:translateY(-8px)}.dq:hover .dqi img:nth-child(2){transition-delay:.06s;transform:translateY(-14px)}.dq:hover .dqi img:nth-child(3){transition-delay:.12s}.dq:focus-visible{border-radius:34px}
+@media (max-width:820px){.dq{grid-template-columns:1fr;justify-items:center;text-align:center;padding:26px 20px;gap:16px}.dqi{grid-row:1;margin-block:-58px 0}.dq .bt{width:100%}.dq{margin-top:84px}}
+.doors h2{font-family:var(--fh);font-weight:800;font-size:clamp(34px,4.4vw,66px);line-height:1.15;text-align:center;margin-bottom:3vh}.doors h2 em{display:inline-block;font-style:normal;color:var(--deep)}
+.drow{display:flex;gap:clamp(14px,2.4vw,40px);max-width:1280px;margin:auto}
+.door{flex:1 1 0;min-width:0;position:relative;transition:flex-grow .85s var(--ease);--k:#FFBDBD;--k2:#F4A6A4;--k3:#FFD3CF;--ik:#0F3D2E}.door.open{flex-grow:1.75}
+.door.grove{--k:#86AB47;--k2:#6B8F3E;--k3:#A7C957}.door.wild{--k:#17513C;--k2:#0F3D2E;--k3:#2A6E50;--ik:#F3E7D3}
+.arch{position:relative;height:clamp(300px,40vh,460px);border-radius:190px 190px 10px 10px;overflow:hidden;perspective:1100px;border:11px solid #FBF6EC;border-bottom-width:0;box-shadow:0 0 0 3px var(--k2),0 22px 34px -10px rgba(15,61,46,.35);isolation:isolate}
+.sc{position:absolute;inset:0;width:100%;height:100%;transform:scale(1.14);transform-origin:50% 100%;transition:transform 1.3s var(--ease)}.open .sc{transform:none}
+.door .tn{position:absolute;left:50%;top:47%;width:min(210px,52%,21vh);height:auto;transform:translate(-50%,-44%) scale(.74);transition:transform .95s cubic-bezier(.3,1.35,.5,1) .12s;filter:drop-shadow(0 16px 14px rgba(10,35,25,.32))}.open .tn{transform:translate(-50%,-57%) scale(1)}
+.dleaf{position:absolute;top:0;bottom:0;width:50.2%;background:linear-gradient(90deg,var(--k2),var(--k) 12% 88%,var(--k2));transition:transform 1s cubic-bezier(.45,.05,.2,1),filter 1s;box-shadow:inset 0 0 0 1px rgba(15,61,46,.14)}
+.dleaf.l{left:0;transform-origin:0 50%}.dleaf.r{right:0;transform-origin:100% 50%}.dleaf .pn{position:absolute;inset:34px 22px 34px;border:3px solid var(--k2);border-radius:140px 8px 8px 8px;background:var(--k3);display:grid;place-items:center;box-shadow:inset 0 3px 0 rgba(15,61,46,.12)}.dleaf.r .pn{border-radius:8px 140px 8px 8px}
+.dleaf svg{width:min(62%,110px);fill:var(--k);stroke:var(--k2);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.dleaf>i{position:absolute;top:56%;width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc3bf,var(--coral) 55%,#d4564f);box-shadow:0 3px 5px rgba(15,61,46,.4)}.dleaf.l>i{right:7px}.dleaf.r>i{left:7px}
+.door:not(.open):hover .dleaf.l,.peek:not(.open) .dleaf.l{transform:rotateY(17deg)}.door:not(.open):hover .dleaf.r,.peek:not(.open) .dleaf.r{transform:rotateY(-17deg)}
+.open .dleaf.l{transform:rotateY(80deg);filter:brightness(.82)}.open .dleaf.r{transform:rotateY(-80deg);filter:brightness(.82)}
+.door>button{position:absolute;inset:0;z-index:2;cursor:pointer}.door>button:focus-visible{border-radius:190px 190px 10px 10px}.door.open>button{pointer-events:none}
+.mo{position:absolute;inset:auto 0 0;padding:0 max(34px,12%) 22px;display:grid;justify-items:center;gap:11px;text-align:center;color:var(--ik);opacity:0;transform:translateY(22px);transition:opacity .2s,transform .5s var(--ease)}.mo p{font-size:15.5px;line-height:1.65;max-width:25em;font-weight:500;text-wrap:balance}.open .mo{opacity:1;transform:none;transition-delay:.45s}
+.pl{padding-top:14px;display:grid;justify-items:center;text-align:center}.pl h3{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;justify-content:center;font-weight:400}.pl h3 b{font:400 clamp(32px,2.7vw,42px)/1.15 'Kaushan Script',cursive}.pl h3 span{font:700 clamp(19px,1.45vw,23px)/1.5 var(--fa);color:#3f5a20}.pl p{font-weight:700;font-size:15.5px;margin:2px 0 8px}
+.pl ul{list-style:none;width:min(100%,290px);display:grid;gap:7px;margin:0 0 14px;padding:0}.pl li{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;white-space:nowrap}.pl li>i{flex:none;width:78px;height:8px;border-radius:9px;background:rgba(15,61,46,.14);overflow:hidden}.pl u{display:block;height:100%;border-radius:9px;background:var(--forest);transform-origin:100% 50%;transform:scaleX(0);transition:transform .8s var(--ease)}.pl li:nth-child(2) u{background:var(--coral);transition-delay:.1s}.pl li:nth-child(3) u{background:var(--lime);transition-delay:.2s}.doors.in .pl u{transform:none}.pl .bt{width:min(100%,290px);min-height:48px}
+/* three ways to reveal a tin, all on hover: nature parts (live), doors, window */
+.cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}.cl,.cr{transition:transform 1.05s cubic-bezier(.3,1.05,.4,1)}.cl,.cr{will-change:transform}.cl{transform-origin:calc(50% - 180px*var(--u,1)) 100%}.cr{transform-origin:calc(50% + 180px*var(--u,1)) 100%}
+.door:not(.open):hover .cl{transform:translateX(calc(-16px*var(--u,1)))}.door:not(.open):hover .cr{transform:translateX(calc(16px*var(--u,1)))}
+.open .cl{transform:translateX(calc(-250px*var(--u,1))) rotate(-9deg)}.open .cr{transform:translateX(calc(250px*var(--u,1))) rotate(9deg)}
+.doors:not([data-v=nature]) .cv,.doors:not([data-v=door]) .dleaf{display:none}
+[data-v=nature] .door:not(.open) .tn,[data-v=window] .door:not(.open) .tn{transform:translate(-50%,-50%) scale(.9)}[data-v=window] .door:not(.open) .grow{transform:scaleY(.6)}[data-v=window] .door:not(.open) .puff{transform:translateY(34px)}
+.doors:not([data-v=door]) .door.open{flex-grow:1.4}.doors:not([data-v=door]) .mo{padding-inline:22px}
+.door .cv .grow,.door .cv .puff{transform:none!important}
+.sway{animation:sway 5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}@keyframes sway{from{transform:rotate(-1.2deg)}to{transform:rotate(1.2deg)}}
+.door .run{position:absolute;left:0;bottom:33%;width:150px;height:auto;transform:translateX(-170px)}.wild.open .run{animation:dash 4.6s .7s linear infinite}
+@keyframes dash{0%{transform:translateX(-170px)}70%,100%{transform:translateX(760px)}}
+.fly{animation:tw 2.4s ease-in-out infinite alternate}@keyframes tw{from{opacity:.15}}
+.grow{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(.25);transition:transform .9s cubic-bezier(.3,1.4,.5,1) calc(var(--i,0)*45ms + .2s)}.open .grow{transform:none}.world .grow{transition:transform .9s cubic-bezier(.3,1.4,.5,1) calc(var(--i,0)*40ms);transform:scaleY(.34)}.world.up .grow{transform:scaleY(1.12)}
+.puff{transform:translateY(90px);transition:transform 1.1s var(--ease) calc(var(--i,0)*90ms)}.open .puff,.world .puff{transform:none}
+
+/* quiz: the original section, with a card that acts out its three steps */
+#quiz .h2{font-family:var(--fh);font-weight:800}#quiz .h2 b{color:var(--forest);font-weight:800;background:linear-gradient(var(--coral),var(--coral)) 0 90%/100% .15em no-repeat}
+#quiz .steps li{opacity:.72;transition:opacity .4s,transform .5s var(--ease)}#quiz .steps i{transition:background .4s,color .4s,transform .5s cubic-bezier(.34,1.56,.64,1)}
+#quiz[data-step="1"] li:nth-child(1),#quiz[data-step="2"] li:nth-child(2),#quiz[data-step="3"] li:nth-child(3){opacity:1;transform:translateX(-8px)}
+#quiz[data-step="1"] li:nth-child(1) i,#quiz[data-step="2"] li:nth-child(2) i,#quiz[data-step="3"] li:nth-child(3) i{background:var(--coral);color:var(--forest);transform:scale(1.18)}
+.qshow{position:relative;height:500px;width:min(100%,430px);justify-self:center;pointer-events:none}
+#quiz .qshow .qcard{position:absolute;inset:26px 0 auto;height:430px;max-width:none;transition:transform .8s cubic-bezier(.3,1.2,.5,1);display:flex;flex-direction:column;justify-content:center;transform-origin:50% 120%}
+#quiz .qa2,#quiz .qa3{text-align:center;align-items:center}#quiz .qshow .qa2{background:var(--lime)}#quiz .qshow .qa3{background:var(--forest);color:var(--cream)}
+#quiz[data-step="1"] .qa1,#quiz[data-step="2"] .qa2,#quiz[data-step="3"] .qa3{transform:rotate(-2deg);z-index:3}
+#quiz[data-step="1"] .qa2,#quiz[data-step="2"] .qa3,#quiz[data-step="3"] .qa1{transform:rotate(4deg) translate(14px,8px) scale(.97);z-index:2}
+#quiz[data-step="1"] .qa3,#quiz[data-step="2"] .qa1,#quiz[data-step="3"] .qa2{transform:rotate(9deg) translate(28px,16px) scale(.94);z-index:1}
+#quiz .opt{animation:none}#quiz[data-step="1"] .opt{animation:pick 1.5s both}#quiz[data-step="1"] .opt:nth-of-type(3){animation-delay:1.4s}#quiz[data-step="1"] .opt:nth-of-type(4){animation-name:pickstay;animation-delay:2.8s}
+@keyframes pick{0%,100%{background:transparent;border-color:rgba(15,61,46,.2)}18%,82%{background:var(--lime);border-color:var(--lime)}}@keyframes pickstay{18%,100%{background:var(--lime);border-color:var(--lime)}}
+.bowl{width:230px;aspect-ratio:1;border-radius:50%;border:13px solid #FBF6EC;background:var(--pic) 74% 70%/260%;box-shadow:0 18px 30px rgba(15,61,46,.28);margin-bottom:8px}
+.qt{display:flex;align-items:flex-end;justify-content:center;margin:6px 0 10px}.qt img{width:118px;height:auto;margin-inline:-8px;transform:translateY(60px) scale(.8);opacity:0;transition:transform .7s cubic-bezier(.3,1.4,.5,1),opacity .3s}.qt img:nth-child(2){width:146px;z-index:1;transition-delay:.12s}.qt img:nth-child(3){transition-delay:.24s}#quiz[data-step="3"] .qt img{transform:none;opacity:1}#quiz .qa3 p{opacity:1}
+.qwk{position:absolute;z-index:5;width:104px;height:auto;left:0;top:0;transform-origin:50% 50%;filter:drop-shadow(0 12px 10px rgba(10,35,25,.28))}
+#quiz[data-step="1"] .qwk{animation:qstep 4.3s both}#quiz[data-step="2"] .qwk{animation:stir 1.15s linear infinite}#quiz[data-step="3"] .qwk{transform:translate(-64px,236px) rotate(-18deg);transition:transform .9s var(--ease)}
+@keyframes qstep{0%,28%{transform:translate(-52px,-52px) rotate(158deg)}36%,60%{transform:translate(-52px,12px) rotate(152deg)}69%,100%{transform:translate(-52px,76px) rotate(158deg)}}
+@keyframes stir{0%,100%{transform:translate(162px,-66px) rotate(172deg)}25%{transform:translate(198px,-50px) rotate(186deg)}50%{transform:translate(162px,-36px) rotate(190deg)}75%{transform:translate(126px,-50px) rotate(176deg)}}
+
+/* the quiz prompt stands out: the only coral pill in the nav, with a soft ring every few seconds */
+.nav>.pill,.nav :not(.menu)>.pill,body.dark .nav :not(.menu)>.pill,body.dark .nav>.pill{background:var(--coral);color:var(--forest);font-weight:800;font-size:max(13px,calc(16*var(--n)));height:max(34px,calc(42*var(--n)));animation:call 5s 1.5s infinite;transition:transform .25s,background .2s}
+.nav :not(.menu)>.pill:hover,.nav>.pill:hover{background:#ff938f;transform:translateY(-2px)}
+@keyframes call{0%{box-shadow:0 0 0 0 rgba(255,127,122,.65)}22%,100%{box-shadow:0 0 0 13px rgba(255,127,122,0)}}
+#quiz .eyebrow{background:var(--forest);color:var(--cream);font-size:1.2em;letter-spacing:0;padding:.5em 1.3em}
+@media (max-width:520px){.nav :not(.menu)>.pill,.nav>.pill{font-size:12.5px!important;padding:0 11px!important}}
+@media (max-width:380px){.nav .logo img{height:26px!important}.nav .lnk{padding:0 8px!important}}
+@media (max-width:360px){.dqi img{height:94px}.dqi img:nth-child(2){height:112px}}
+@media (max-width:345px){.dact{flex-wrap:wrap!important;justify-content:center}.nav{padding-inline:8px!important}.nav .logo img{height:22px!important}.nav :not(.menu)>.pill,.nav>.pill{font-size:11px!important;padding:0 8px!important}.nav .lnk{font-size:11px!important;padding:0 6px!important}}
+@media (prefers-reduced-motion:reduce){.nav .pill{animation:none!important}}
+
+/* small fixes carried over from the audit */
+.menu{visibility:hidden}.nav.open .menu{visibility:visible}
+.card h5 small{color:var(--deep)}
+
+@media (max-width:820px),(max-aspect-ratio:1/1){
+  .dlogo{top:62px;height:min(8.4vh,84px)}.wkw{right:2vw;height:30vh;top:-11vh}.gh{top:22vh;font-size:15.6vw}.dsub{top:46vh}.dsub .bt{padding:0 1.15em;font-size:15px;min-height:48px}
+  .world{height:37vh}.dtins img{height:min(17vh,32vw)}.dtins img:nth-child(2){height:min(20vh,38vw)}
+  .doors{padding-inline:18px;background:var(--cream)}.drow{flex-direction:column;gap:38px;max-width:460px}.arch{height:min(54vh,440px)}.door .tn{width:min(200px,50%,22vh);top:45%}.mo{padding:0 46px 18px}.mo p{font-size:15px}.dlead{margin:0 10px 22px}.pl li{font-size:15px}.pl li>i{width:96px}.pl ul,.pl .bt{width:100%}.doors h2{margin-bottom:8px}
+  .qshow{height:480px;margin-top:10px;max-width:calc(100% - 30px)}.qwk{width:88px}#quiz .qwrap{gap:6vh}
+}
+@media (min-width:600px) and (max-width:1000px){.gh{font-size:min(13vw,20vh)}.wkw{right:8vw}}
+/* phones: the opening keeps one fixed height, so it does not jump when the browser bar hides */
+@supports (height:100lvh){.dst{--bar:calc(100lvh - 100svh);height:100lvh}.world{bottom:var(--bar)}.world::after{content:'';position:absolute;inset:100% 0 auto;height:calc(var(--bar) + 1px);margin-top:-1px;background:#6B8F3E}.dtins{bottom:calc(3.5vh + var(--bar))}}
+/* text passing under the nav softens instead of colliding with it */
+.nav::before{content:'';position:absolute;inset:0 0 -14px;z-index:-1;pointer-events:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent);opacity:1;transition:opacity .3s}body.attop .nav::before{opacity:0}
+/* finger-sized targets */
+.nav .ico{position:relative}.nav .ico::after{content:'';position:absolute;inset:-12px -8px}
+#end .foot a{display:inline-flex;align-items:center;min-height:44px}
+.eyebrow{font-size:max(13px,.8em);letter-spacing:0}
+@media (min-width:821px) and (max-width:1180px){.pl li{display:grid;gap:4px;justify-items:start}.pl li>i{width:100%}.pl ul{width:min(100%,220px)}.pl .bt{width:min(100%,220px)}}
+@media (max-height:500px) and (orientation:landscape){.dsub{gap:8px}.dsub .bt{min-height:44px}.dsub p{font-size:15px}.dlogo{display:none}body.attop .nav .logo{opacity:1;visibility:visible}.door .tn{top:50%}}
+/* what sets us apart: one short screen. The trade names pop in, get crossed out, and the answer steps in; it plays by itself, so nobody has to scroll through it */
+#names{background:var(--forest);color:var(--cream);padding:clamp(84px,13vh,150px) 5vw clamp(64px,10vh,120px)}
+.nmw{max-width:1240px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,5vw,90px);align-items:center}
+#names .h2{color:var(--cream);font-family:var(--fh);font-weight:800;margin:.35em 0 .5em}#names .nml .h2{font-size:clamp(30px,3.4vw,52px)}#names .answer .h2{font-size:clamp(31px,3.8vw,60px);line-height:1.3;margin-top:0}#names .answer b{color:var(--lime)}
+.tags{display:flex;flex-wrap:wrap;gap:14px 26px}
+#names .tag{position:relative;font-family:var(--fh);font-weight:800;font-size:clamp(20px,2.3vw,36px);line-height:1.25;white-space:nowrap;direction:ltr;color:rgba(243,231,211,.85);opacity:0;transform:translateY(26px) rotate(var(--r)) scale(.8)}
+#names .tag[lang=ar]{direction:rtl}
+#names .tag::after{content:'';position:absolute;inset:52% -5% auto;height:4px;background:var(--coral);border-radius:9px;transform-origin:100% 50%;transform:rotate(-3deg) scaleX(0)}
+.go .tag{animation:tagin .55s calc(var(--i)*70ms) cubic-bezier(.3,1.5,.5,1) forwards,tagout .5s calc(1.45s + var(--i)*70ms) forwards}.go .tag::after{animation:strike .35s calc(1s + var(--i)*70ms) var(--ease) forwards}
+@keyframes tagin{to{opacity:1;transform:rotate(var(--r))}}@keyframes tagout{from{opacity:1}to{opacity:.5}}@keyframes strike{to{transform:rotate(-3deg)}}
+#names .answer>*{opacity:0;transform:translateY(28px)}.go .answer>*{opacity:1!important;transform:none!important;transition:opacity .6s 1.5s,transform .8s 1.5s var(--ease)}.go .answer>p{transition-delay:1.65s}.go .answer>.trio{transition-delay:1.8s}
+#names .answer p{max-width:34em;line-height:1.9;color:#dcd6bf}
+.trio{display:flex;gap:clamp(18px,3vw,48px);margin-top:1.3em}.trio .script{font-family:'Kaushan Script';font-size:clamp(28px,2.8vw,44px);display:block;line-height:1.3}.trio small{font-size:14px;color:#dcd6bf}
+@media (max-width:820px){#names{padding:84px 24px 56px}.nmw{grid-template-columns:minmax(0,1fr);gap:26px;text-align:center}.tags{justify-content:center;gap:8px 20px}#names .tag{font-size:clamp(18px,5.4vw,24px)}.trio{justify-content:center}}
+.nav .lnk[href="#about"]{background:#FBF6EC;color:var(--forest)}
+/* language switch, and what mirrors in the left-to-right page */
+.nav .lnk.lang{background:none;border:1.5px solid currentColor;color:inherit;position:relative}.nav .lnk.lang::after{content:'';position:absolute;inset:-6px}.lang .ls{display:none}
+[dir=ltr] .pl u{transform-origin:0 50%}[dir=ltr] #names .tag::after{transform-origin:0 50%}[dir=ltr] .wkw{right:auto;left:13vw}[dir=ltr] .doors .pl h3 span{font-family:var(--fh);font-weight:700;font-size:17px}
+[dir=ltr] .qwk{left:auto;right:0;scale:-1 1}
+@media (max-width:820px){[dir=ltr] .wkw{left:2vw}}
+@media (min-width:600px) and (max-width:1000px){[dir=ltr] .wkw{left:8vw}}
+.mcart{display:none!important}
+/* phones: all four entries fit the bar; the bag moves into the menu */
+@media (max-width:520px){.nav .right{gap:6px}.nav .right>.ico:not(.menu-btn){display:none}.mcart{display:flex!important}.nav .right>a{white-space:nowrap}.nav .lnk{font-size:12.5px!important;padding:0 9px!important;height:34px}.nav :not(.menu)>.pill{font-size:12.5px!important;padding:0 10px!important}.nav .logo img{height:29px!important}}
+@media (max-width:402px){.nav{padding-inline:8px!important}.nav .right{gap:5px}.nav .lnk{font-size:11.5px!important;padding:0 7px!important}.nav :not(.menu)>.pill{font-size:11.5px!important;padding:0 8px!important}.nav .logo img{height:25px!important}}
+@media (max-width:520px){.lang .lf{display:none}.lang .ls{display:inline}.nav .lnk.lang{padding:0 6px!important;min-width:30px;justify-content:center}}
+@media (max-width:386px){.nav .right>.lnk[href="#products"]{display:none}}
+@media (max-width:345px){.nav .lnk[href="#about"]{display:none}}
+/* phones: the photo is lifted so the splash lands between the buttons and the tins, and the plate's edge stays out */
+@media (max-aspect-ratio:3/4){:root{--pic:url(../assets/matcha-m.webp)}.dph{background-size:auto,auto 126%;background-position:0 0,65.5% 0}.bowl{background-position:50% 62%;background-size:100%}}
+/* smoothness: nothing off screen keeps moving, and no blur is recomputed while scrolling */
+.rest,.rest *,.rest *::before,.rest *::after{animation-play-state:paused!important}
+.door .tn,.dleaf{will-change:transform}
+.nav :not(.menu)>.pill{animation-iteration-count:3!important}
+@media (max-width:820px){#grain{display:none}.sway,.fly{animation:none!important}.bz,.rvb,.in .bz,.vis .rvb{filter:none!important}
+ .nav::before{backdrop-filter:none;-webkit-backdrop-filter:none;-webkit-mask:none;mask:none;background:linear-gradient(var(--nv,var(--cream)) 60%,transparent)}body.inhero .nav::before{opacity:0}
+ .fab{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--cream)}}
+.marq{overflow:hidden}.marq div,.door .run,.qwk,.sc,.ghost-word{will-change:transform}
+/* the nav pill's ring grows as a layer of its own instead of repainting the bar */
+.nav :not(.menu)>.pill,.nav>.pill{animation:none!important;position:relative}
+.nav :not(.menu)>.pill::after,.nav>.pill::after{content:'';position:absolute;inset:-11px;border:11px solid var(--coral);border-radius:99px;pointer-events:none;opacity:0;animation:ring 5s 1.5s 3}
+@keyframes ring{0%{transform:scale(.86,.7);opacity:.6}22%,100%{transform:none;opacity:0}}
+/* every cloud, tree and leaf in a product's world is a small picture of its own, so all of them can grow and move without redrawing the scene */
+.sc>*{position:absolute}.sc>.st{inset:0;width:100%;height:100%}
+.it{left:calc(50% + var(--x)*var(--u,1)*1px);bottom:calc(var(--y)*var(--u,1)*1px);width:calc(var(--w)*var(--u,1)*1px);height:calc(var(--h)*var(--u,1)*1px);overflow:visible}
+.it.leaf{transform:scale(.2)}.open .it.leaf{transform:none}.sc .fly{width:calc(var(--w)*1px);height:calc(var(--w)*1px);border-radius:50%;background:#E8F5A8;left:calc(50% + var(--x)*var(--u,1)*1px);bottom:calc(var(--y)*var(--u,1)*1px)}
+.open .it.puff{animation:drift 6s calc(var(--i)*-1.7s) ease-in-out infinite alternate}.open .it.grow{animation:lean 4.5s calc(var(--i)*-.8s) ease-in-out infinite alternate}
+@keyframes drift{from{translate:-9px 0}to{translate:9px -3px}}@keyframes lean{from{rotate:-1.8deg}to{rotate:1.8deg}}
+.open .tn{animation:bob 3.6s 1.2s ease-in-out infinite alternate}@keyframes bob{to{translate:0 -7px}}
+@media (max-width:820px){.open .cl{transform:translateX(calc(-205px*var(--u,1))) rotate(-9deg)}.open .cr{transform:translateX(calc(205px*var(--u,1))) rotate(9deg)}.wild.open .cl{transform:translateX(calc(-232px*var(--u,1))) rotate(-9deg)}.wild.open .cr{transform:translateX(calc(232px*var(--u,1))) rotate(9deg)}.cl,.cr{animation:lean 5s ease-in-out infinite alternate}.cr{animation-delay:-2.4s}.sc .fly{animation:tw 2.4s ease-in-out infinite alternate!important}}
+/* phones: pinned screens keep one height while the browser bar slides away, and the opening landscape holds still */
+@media (max-width:820px){#about .wrap,#why .pin{height:100svh}#end{min-height:100svh}
+ .world .grow,.world.up .grow,.world .puff{transition:none}.door{transition:none}.dleaf{transition:transform 1s cubic-bezier(.45,.05,.2,1)}.open .dleaf.l,.open .dleaf.r{filter:none}}
+@media (prefers-reduced-motion:reduce){.nav .pill::after{animation:none!important}.cue i,.it,.cl,.cr,.door .tn,#names .tag,#names .tag::after{animation:none!important}#names .tag{opacity:.5;transform:none}#names .tag::after{transform:rotate(-3deg)}#names .answer>*{opacity:1;transform:none;transition:none!important}.dp{display:none}.dive{height:100vh}.pl u,.dleaf,.door,.sc,.door .tn,.mo,.grow,.puff,.steps li,#quiz .qcard,.qwk,.qt img{transition:none!important}#quiz .qwk,#quiz .opt,.door .run,.fly,.sway{animation:none!important}.cl,.cr{transition:none!important}#quiz .qwk{transform:translate(-52px,-52px) rotate(158deg)}#quiz .steps li{opacity:1}}
+</style>
+</head>
+<body class="attop">
+<a class="skip" href="#main">Skip to content</a>
+
+<div id="grain" aria-hidden="true"></div>
+<header class="nav">
+  <a class="logo" href="#top"><img src="../assets/logo.webp" alt="Mossy Matcha"></a>
+  <div class="right">
+    <a class="lnk" href="#about">About us</a>
+    <a class="lnk" href="#names">Why Mossy</a>
+    <a class="lnk" href="#products">Products</a>
+    <a class="pill" href="https://quiz.mossymatcha.com/?lang=en">Not sure which?</a>
+    <a class="lnk lang" href="../" lang="ar" hreflang="ar"><span class="lf">العربية</span><span class="ls">ع</span></a>
+    <a class="ico" href="https://mossymatcha.com/en/cart" aria-label="Cart"><svg viewBox="0 0 24 24"><path d="M5.5 9h13l-1.2 11h-10.6z"/><path d="M8.7 9V7.2a3.3 3.3 0 0 1 6.6 0V9"/></svg></a>
+    <button class="ico menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path class="m1" d="M3 6.5h18"/><path class="m2" d="M3 12h18"/><path class="m3" d="M3 17.5h18"/></svg></button>
+  </div>
+  <nav id="menu" class="menu" aria-label="Menu">
+    
+    <a href="#about">About us</a>
+    <a href="#names">Why Mossy<small>No grades here</small></a>
+    <a href="#products">Products<small>Shop matcha</small></a>
+    <a href="#faq">Common questions</a>
+    <a class="mcart" href="https://mossymatcha.com/en/cart">Cart</a>
+    <a class="pill" href="https://quiz.mossymatcha.com/?lang=en">Help me choose</a>
+  </nav>
+</header>
+<div class="fab"><a class="f1" href="#products">Shop now</a><a class="f2" href="https://quiz.mossymatcha.com/?lang=en">Not sure which?</a></div>
+
+<main id="main">
+
+<section class="dive" id="top"><div class="dst">
+  <div class="dph"></div><i class="shade" aria-hidden="true"></i>
+  <canvas aria-hidden="true"></canvas>
+  <div class="world" aria-hidden="true"><svg viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" data-scene="hero"></svg><img class="run" src="../assets/cheetah.webp" width="1000" height="333" alt=""></div>
+  <div class="dtins"><img src="../assets/tin-cloud.webp" width="680" height="768" alt="Mossy Cloud"><img src="../assets/tin-grove.webp" width="680" height="768" alt="Mossy Grove"><img src="../assets/tin-wild.webp" width="680" height="768" alt="Mossy Wild"></div>
+  <div class="wkw" aria-hidden="true"><img src="../assets/whisk-matcha.webp" width="371" height="900" alt="">
+    <i class="dp" style="--x:30%;--t:3.4s;--d:.4s;--s:1"></i><i class="dp" style="--x:47%;--t:2.7s;--d:1.1s;--s:1.35"></i><i class="dp" style="--x:63%;--t:3.9s;--d:2s;--s:.85"></i><i class="dp" style="--x:78%;--t:4.6s;--d:.9s;--s:.7"></i></div>
+  <div class="dtop"><img class="dlogo" src="../assets/logo.webp" width="700" height="326" alt="Mossy Matcha">
+    <h1><span class="vh">GOOD ENERGY</span><span class="gh" dir="ltr">GROWS HERE.</span></h1>
+    <div class="dsub"><p>Premium Japanese matcha in three characters: smooth, balanced and rich.</p>
+      <div class="dact"><a class="bt" href="#products">Shop matcha</a><a class="bt line" href="https://quiz.mossymatcha.com/?lang=en">Help me choose</a></div>
+      <ul class="facts"><li>From Japan</li><li>100% matcha</li><li>30 g tin</li></ul></div></div>
+  <a class="cue" href="#products"><i aria-hidden="true"></i>Meet our matcha</a>
+  <i class="mk" data-dark></i>
+</div></section>
+
+<section class="doors" data-v="nature" id="products" aria-label="Products"><h2>Meet our matcha</h2><p class="dlead">Three premium Japanese matchas, each with a world of its own.</p><div class="drow">
+<article class="door cloud" id="cloud"><div class="arch"><svg class="sc" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice" data-scene="cloud" aria-hidden="true"></svg>
+  <img class="tn" src="../assets/tin-cloud.webp" width="680" height="768" alt="Mossy Cloud · Premium Japanese matcha"><svg class="cv" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice" data-scene="cloudFront" aria-hidden="true"></svg><div class="mo"><p>Premium Japanese matcha with natural sweetness, a creamy texture and low bitterness.</p></div><span class="dleaf l"><span class="pn"><svg viewBox="0 0 100 90"><path d="M22 62a15 15 0 0 1 3-29 22 22 0 0 1 42-4 17 17 0 0 1 11 33z"/></svg></span><i></i></span><span class="dleaf r"><span class="pn"><svg viewBox="0 0 100 90"><path d="M22 62a15 15 0 0 1 3-29 22 22 0 0 1 42-4 17 17 0 0 1 11 33z"/></svg></span><i></i></span>
+  <button type="button" aria-expanded="false" aria-label="See Cloud"></button></div>
+  <div class="pl"><h3><b dir="ltr">Cloud</b><span>Smooth & creamy</span></h3><p>Premium Japanese matcha · 30 g</p><ul><li><span>Matcha strength: <b>Light</b></span><i><u style="width:33%"></u></i></li><li><span>Bitterness: <b>Low</b></span><i><u style="width:20%"></u></i></li><li><span>Natural sweetness: <b>Clear</b></span><i><u style="width:80%"></u></i></li></ul><a class="bt" href="https://mossymatcha.com/en/mossy-cloud/p710385720">Shop Cloud</a></div></article>
+<article class="door grove" id="grove"><div class="arch"><svg class="sc" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice" data-scene="grove" aria-hidden="true"></svg>
+  <img class="tn" src="../assets/tin-grove.webp" width="680" height="768" alt="Mossy Grove · Premium Japanese matcha"><svg class="cv" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice" data-scene="groveFront" aria-hidden="true"></svg><div class="mo"><p>Balanced premium Japanese matcha, aromatic with a nutty note and low to medium bitterness.</p></div><span class="dleaf l"><span class="pn"><svg viewBox="0 0 100 90"><path d="M50 8 70 38H60L78 64H56v12H44V64H22l18-26H30z"/></svg></span><i></i></span><span class="dleaf r"><span class="pn"><svg viewBox="0 0 100 90"><path d="M50 8 70 38H60L78 64H56v12H44V64H22l18-26H30z"/></svg></span><i></i></span>
+  <button type="button" aria-expanded="false" aria-label="See Grove"></button></div>
+  <div class="pl"><h3><b dir="ltr">Grove</b><span>Aromatic & everyday</span></h3><p>Premium Japanese matcha · 30 g</p><ul><li><span>Matcha strength: <b>Medium</b></span><i><u style="width:66%"></u></i></li><li><span>Bitterness: <b>Low to medium</b></span><i><u style="width:40%"></u></i></li><li><span>Natural sweetness: <b>Low</b></span><i><u style="width:40%"></u></i></li></ul><a class="bt" href="https://mossymatcha.com/en/mossy-grove/p1483025617">Shop Grove</a></div></article>
+<article class="door wild" id="wild"><div class="arch"><svg class="sc" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice" data-scene="wild" aria-hidden="true"></svg><img class="run" src="../assets/cheetah.webp" width="1000" height="333" alt="">
+  <img class="tn" src="../assets/tin-wild.webp" width="680" height="768" alt="Mossy Wild · Premium Japanese matcha"><svg class="cv" viewBox="0 0 600 560" preserveAspectRatio="xMidYMax slice" data-scene="wildFront" aria-hidden="true"></svg><div class="mo"><p>Premium Japanese matcha with a rich taste that stays clear even with syrups and flavours, and low bitterness.</p></div><span class="dleaf l"><span class="pn"><svg viewBox="0 0 100 90"><path d="M50 82C22 62 24 30 50 6c26 24 28 56 0 76zM50 82V30M50 60 38 48M50 60l12-12"/></svg></span><i></i></span><span class="dleaf r"><span class="pn"><svg viewBox="0 0 100 90"><path d="M50 82C22 62 24 30 50 6c26 24 28 56 0 76zM50 82V30M50 60 38 48M50 60l12-12"/></svg></span><i></i></span>
+  <button type="button" aria-expanded="false" aria-label="See Wild"></button></div>
+  <div class="pl"><h3><b dir="ltr">Wild</b><span>Rich & clear</span></h3><p>Premium Japanese matcha · 30 g</p><ul><li><span>Matcha strength: <b>Rich</b></span><i><u style="width:100%"></u></i></li><li><span>Bitterness: <b>Low</b></span><i><u style="width:20%"></u></i></li><li><span>Natural sweetness: <b>Medium</b></span><i><u style="width:60%"></u></i></li></ul><a class="bt" href="https://mossymatcha.com/en/mossy-wild/p71094073">Shop Wild</a></div></article>
+</div><a class="dq" href="https://quiz.mossymatcha.com/?lang=en"><span class="dqt"><b>Help me choose</b><span>Three simple questions, then we'll suggest the one that suits your taste.</span></span><span class="dqi" aria-hidden="true"><img src="../assets/tin-cloud.webp" alt=""><img src="../assets/tin-grove.webp" alt=""><img src="../assets/tin-wild.webp" alt=""></span><span class="bt">Help me choose →</span></a></section>
+
+<div class="post">
+
+<section id="names">
+  <div class="nmw">
+    <div class="nml"><span class="eyebrow">Why Mossy?</span><h2 class="h2">All those names are confusing.</h2>
+      <div class="tags"><span class="tag" lang="en" style="--i:0;--r:-3deg">CEREMONIAL</span><span class="tag" lang="en" style="--i:1;--r:3deg">PREMIUM</span><span class="tag" lang="en" style="--i:2;--r:-2deg">CLASSIC</span><span class="tag" lang="en" style="--i:3;--r:2deg">CULINARY</span><span class="tag" lang="en" style="--i:4;--r:4deg">GRADE A</span><span class="tag" lang="en" style="--i:5;--r:-4deg">TOP GRADE</span><span class="tag" lang="en" style="--i:6;--r:-2deg">BARISTA GRADE</span><span class="tag" lang="en" style="--i:7;--r:3deg">SUPERIOR</span><span class="tag" lang="en" style="--i:8;--r:2deg">LATTE GRADE</span></div></div>
+    <div class="answer"><h2 class="h2">We don’t do grades.<br>Everything we sell is <b>100% premium Japanese matcha.</b></h2>
+      <p>These are trade names, and many have no shared standard. So we talk about taste, not labels.</p>
+      <div class="trio"><div><span class="script">Cloud</span><small>Smooth & creamy</small></div><div><span class="script">Grove</span><small>Aromatic & everyday</small></div><div><span class="script">Wild</span><small>Rich & clear</small></div></div></div>
+  </div>
+</section>
+
+<section id="quiz" data-step="1">
+  <div class="qwrap">
+    <div class="qtext rv2">
+      <span class="eyebrow">Not sure which?</span>
+      <h2 class="h2">Not sure what you want?<br><b>Let’s find out.</b></h2>
+      <p>Three simple questions about your taste, then we'll suggest Cloud, Grove or Wild.</p>
+      <ol class="steps">
+        <li><i>1</i>Answer three questions</li>
+        <li><i>2</i>We suggest your matcha</li>
+        <li><i>3</i>Order it from the store</li>
+      </ol>
+      <a class="btn big-btn" href="https://quiz.mossymatcha.com/?lang=en">Start the quiz →</a>
+    </div>
+    <div class="qshow rv2" aria-hidden="true">
+      <div class="qcard qa1"><div class="qtop"><span>Question 1 of 3</span><b class="dots"><i class="on"></i><i></i><i></i></b></div>
+        <h3>How do you like your matcha to feel?</h3><div class="opt">Creamy and smooth</div><div class="opt">Balanced</div><div class="opt">Rich and full</div></div>
+      <div class="qcard qa2"><div class="bowl"></div><h3>Preparing your match…</h3></div>
+      <div class="qcard qa3"><h3>Your matcha</h3><div class="qt"><img src="../assets/tin-cloud.webp" alt=""><img src="../assets/tin-grove.webp" alt=""><img src="../assets/tin-wild.webp" alt=""></div><p>Choose by taste, not by name.</p></div>
+      <img class="qwk" src="../assets/whisk-matcha.webp" width="371" height="900" alt="">
+    </div>
+  </div>
+</section>
+
+<section id="about" data-prog="sticky">
+  <div class="wrap">
+    <div class="ghost-word" aria-hidden="true">MOSSY</div>
+    <div>
+      <span class="eyebrow">What is Mossy?</span>
+      <h2 class="h2">From nature,<br>into your day.</h2>
+      <p class="reveal" data-words>Mossy is named after *green moss* and the calm of nature. We love how small things grow quietly and add something beautiful to your day. That’s why we chose *100% premium Japanese matcha* and made it simple with three characters: smooth, balanced and rich. Choose by taste, *not by name.*</p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <div class="disc"></div>
+      <svg viewBox="0 0 400 400">
+        <path class="stem" pathLength="1" d="M200 232 C194 196 212 168 200 134 C190 104 204 76 212 46"/>
+        <path class="lv" style="--t:.2;fill:#A7C957" d="M199 196 C164 188 140 164 136 136 C172 138 196 162 199 196Z"/>
+        <path class="lv" style="--t:.35;fill:#6B8F3E" d="M203 160 C238 152 262 128 266 100 C230 102 205 126 203 160Z"/>
+        <path class="lv" style="--t:.5;fill:#A7C957" d="M201 112 C172 102 154 80 152 58 C182 62 200 84 201 112Z"/>
+        <path class="lv" style="--t:.65;fill:#FF7F7A" d="M212 46 m-13 0 a13 13 0 1 0 26 0 a13 13 0 1 0 -26 0"/>
+      </svg>
+      <img class="atin" src="../assets/tin-grove.webp" alt="">
+    </div>
+  </div>
+</section>
+
+
+
+<section id="faq">
+  <h2 class="h2 rv2">Common questions</h2>
+  <div class="qa rv2"><button aria-expanded="false">I don’t know which one to pick. What should I do?<i></i></button><div class="ans"><div><p>Take <a href="https://quiz.mossymatcha.com/?lang=en" style="text-decoration:underline">the quiz</a>: three simple questions about your taste, and we'll suggest the matcha that suits you.</p></div></div></div>
+  <div class="qa rv2"><button aria-expanded="false">What’s the difference between Cloud, Grove and Wild?<i></i></button><div class="ans"><div><p>Only the taste. Cloud is smooth and creamy, Grove is aromatic and balanced, and Wild is rich and clear. All three are premium Japanese matcha, and the quiz helps you choose.</p></div></div></div>
+  <div class="qa rv2"><button aria-expanded="false">What do “ceremonial” and “premium” mean?<i></i></button><div class="ans"><div><p>They are common trade names, and many have no shared standard. At Mossy every product is premium, and we tell them apart by taste alone.</p></div></div></div>
+  <div class="qa rv2"><button aria-expanded="false">Where does the matcha come from?<i></i></button><div class="ans"><div><p>From Japan. It is 100% Japanese matcha.</p></div></div></div>
+  <div class="qa rv2"><button aria-expanded="false">How bitter is each one?<i></i></button><div class="ans"><div><p>All of them sit below the middle. On a scale of 10, based on the producer’s specifications, Cloud is 2, Wild is 2 and Grove is 4. How it feels also depends on the water temperature and how you prepare it.</p></div></div></div>
+  <div class="qa rv2"><button aria-expanded="false">How do I make my matcha less bitter?<i></i></button><div class="ans"><div><p>Use water between 65 and 75°C, because boiling water brings out the most bitterness. Sift the powder before whisking.</p></div></div></div>
+  <div class="qa rv2"><button aria-expanded="false">How do I store it?<i></i></button><div class="ans"><div><p>Close the tin tightly and keep it somewhere cool and dry, away from light and heat. Use it within a few weeks of opening.</p></div></div></div>
+  <div class="qa rv2"><button aria-expanded="false">How big is the tin?<i></i></button><div class="ans"><div><p>Each one comes in a 30 g metal tin.</p></div></div></div>
+</section>
+
+<section id="end" data-dark>
+  <span class="eyebrow rv2">Not sure what you want?</span>
+  <h2 class="h2 rv2">Find the matcha<br>that’s yours.</h2>
+  <div class="acts rv2"><a class="btn" href="https://quiz.mossymatcha.com/?lang=en">Help me choose</a><a class="btn ghost" href="#products">Shop matcha</a></div>
+  <div class="marq" aria-hidden="true"><div>GOOD ENERGY GROWS HERE<em>✳</em>GOOD ENERGY GROWS HERE<em>✳</em></div><div>GOOD ENERGY GROWS HERE<em>✳</em>GOOD ENERGY GROWS HERE<em>✳</em></div></div>
+  <footer class="foot">
+    <img src="../assets/logo.webp" alt="Mossy Matcha">
+    <nav><a href="#products">Products</a><a href="#about">About us</a><a href="https://quiz.mossymatcha.com/?lang=en">Help me choose</a><a href="https://www.tiktok.com/@mossy.matcha">TikTok</a></nav>
+    <span>© 2026 Mossy Matcha · Premium Japanese matcha</span>
+  </footer>
+</section>
+
+</div>
+</main>
+
+<script>
+/* ---- v5: illustrated worlds, dive hero, doors, quiz card ---- */
+(() => {
+  const $ = q => document.querySelector(q), $$ = q => [...document.querySelectorAll(q)];
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), seg = (v, a, b) => clamp((v - a) / (b - a)), lerp = (a, b, t) => a + (b - a) * t;
+  const eio = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, eo = t => 1 - Math.pow(1 - t, 3);
+
+  /* the tin-label artwork, redrawn as shapes so it can grow and move */
+  const pine = (x, b, h, dark, i) => { const w = h * .46, [p, q] = dark ? ['#0F3D2E', '#1F5C43'] : ['#4F7A35', '#6B8F3E'], T = (y0, y1, k, c) => `<path d="M${x} ${b - h * y1}L${x + w * k} ${b - h * y0}H${x - w * k}Z" fill="${c}"/>`;
+    return `<g class="grow" style="--i:${i}"><rect x="${x - 4}" y="${b - h * .08}" width="8" height="${h * .12}" fill="#6B3F2A"/>${T(.06, .5, .5, p)}${T(.3, .74, .39, q)}${T(.54, 1, .28, p)}</g>`; };
+  const puff = (l, i) => `<g class="puff" style="--i:${i}">${l.map(([x, y, r, c]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`).join('')}</g>`;
+  const leaf = (x, y, h, r, c, i) => `<g transform="translate(${x} ${y}) rotate(${r})"><g class="grow" style="--i:${i}"><path d="M0 0C${h * .26} ${-h * .3} ${h * .24} ${-h * .8} 0 ${-h}C${-h * .24} ${-h * .8} ${-h * .26} ${-h * .3} 0 0Z" fill="${c}"/><path d="M0 0V${-h * .86}" stroke="#0F3D2E" stroke-opacity=".5" stroke-width="2.5"/></g></g>`;
+  const flower = (x, y, c) => `<g transform="translate(${x} ${y})">${[0, 72, 144, 216, 288].map(a => `<circle cx="${Math.cos(a / 57.3) * 8}" cy="${Math.sin(a / 57.3) * 8}" r="6.5" fill="${c}"/>`).join('')}<circle r="5" fill="#FF7F7A"/></g>`;
+  const row = (y, r, c, n, off, w) => Array.from({ length: n }, (_, i) => [off + i * w, y + (i % 2) * r * .22, r * (1 + (i % 3) * .12), c]);
+  const S = {
+    cloud: () => `<rect width="600" height="560" fill="#FFE9E2"/><circle cx="440" cy="130" r="50" fill="#FF7F7A"/>${puff([[120, 150, 22, '#FFC6C2'], [146, 138, 28, '#FFC6C2'], [176, 150, 22, '#FFC6C2']], 0)}${puff([[468, 226, 18, '#FFD0CC'], [490, 216, 24, '#FFD0CC'], [516, 227, 18, '#FFD0CC']], 1)}
+      ${puff(row(360, 74, '#F4ABA6', 8, -10, 90), 0)}${puff(row(422, 72, '#FFC6C2', 8, 30, 88), 1)}${puff(row(486, 74, '#FFE0DA', 8, -20, 92), 2)}<rect y="486" width="600" height="80" fill="#FFE0DA"/>`,
+    grove: () => `<rect width="600" height="560" fill="#E2EDBB"/><circle cx="430" cy="170" r="56" fill="#FF7F7A"/><ellipse cx="160" cy="470" rx="420" ry="130" fill="#C4DE8C"/><ellipse cx="500" cy="480" rx="360" ry="120" fill="#B4D273"/>
+      ${[[70, 250], [160, 190], [250, 150], [352, 150], [438, 190], [520, 250], [586, 200]].map(([x, h], i) => pine(x, 408, h * .8, 0, i)).join('')}${[[18, 270], [112, 230], [492, 240], [578, 280]].map(([x, h], i) => pine(x, 440, h, 1, i + 4)).join('')}<path d="M0 424C150 396 420 396 600 426V560H0Z" fill="#D5E6A0"/>`,
+    wild: () => `<rect width="600" height="560" fill="#1B5A43"/><circle cx="446" cy="130" r="50" fill="#FF7F7A"/><path d="M0 300C120 250 260 262 360 290S520 310 600 270V560H0Z" fill="#164A37"/><path d="M0 390C140 360 330 392 600 366V560H0Z" fill="#0F3D2E"/>
+      ${[[150, 408, 230, -14, '#4F7A35'], [196, 414, 150, 4, '#6B8F3E'], [112, 420, 140, -36, '#86AB47'], [452, 408, 230, 14, '#4F7A35'], [404, 414, 150, -4, '#6B8F3E'], [490, 420, 140, 36, '#86AB47']].map((a, i) => leaf(...a, i)).join('')}${flower(172, 396, '#FFBDBD')}${flower(430, 398, '#FFE9E2')}
+      ${Array.from({ length: 14 }, (_, i) => `<circle class="fly" style="animation-delay:${-i * .37}s" cx="${40 + (i * 137) % 520}" cy="${60 + (i * 83) % 260}" r="${2.4 + i % 3}" fill="#E8F5A8"/>`).join('')}`,
+    cloudFront: () => `<g class="cl"><g class="sway">${puff([[60, 400, 92, '#F4ABA6'], [176, 388, 84, '#F4ABA6'], [268, 420, 62, '#F4ABA6'], [40, 480, 92, '#FFC6C2'], [150, 470, 88, '#FFC6C2'], [250, 486, 70, '#FFC6C2'], [90, 556, 90, '#FFE0DA'], [210, 560, 86, '#FFE0DA'], [300, 566, 56, '#FFE0DA']], 0)}</g></g><g class="cr"><g class="sway">${puff([[540, 400, 92, '#F4ABA6'], [424, 388, 84, '#F4ABA6'], [332, 420, 62, '#F4ABA6'], [560, 480, 92, '#FFC6C2'], [450, 470, 88, '#FFC6C2'], [350, 486, 70, '#FFC6C2'], [510, 556, 90, '#FFE0DA'], [390, 560, 86, '#FFE0DA']], 0)}</g></g>`,
+    groveFront: () => { const P = (x, h, d) => `<g class="sway" style="animation-delay:${-x * .013}s">${pine(x, 566, h, d, 0)}</g>`; return `<g class="cl">${P(60, 400, 0)}${P(168, 350, 0)}${P(262, 290, 0)}${P(112, 300, 1)}${P(214, 250, 1)}${P(290, 190, 1)}</g><g class="cr">${P(540, 400, 0)}${P(432, 350, 0)}${P(340, 285, 0)}${P(488, 300, 1)}${P(386, 245, 1)}${P(318, 170, 0)}</g>`; },
+    wildFront: () => { const F = (x, h, r, c) => `<g class="sway" style="animation-delay:${-x * .011}s">${leaf(x, 580, h, r, c, 0)}</g>`; return `<g class="cl">${F(90, 420, -14, '#4F7A35')}${F(170, 370, 4, '#6B8F3E')}${F(236, 330, 12, '#4F7A35')}${F(130, 280, -20, '#86AB47')}${F(240, 230, -6, '#A7C957')}${F(290, 190, 10, '#6B8F3E')}${flower(196, 478, '#FFBDBD')}</g><g class="cr">${F(510, 420, 14, '#4F7A35')}${F(430, 370, -4, '#6B8F3E')}${F(364, 330, -12, '#4F7A35')}${F(470, 280, 20, '#86AB47')}${F(360, 230, 6, '#A7C957')}${F(316, 170, -8, '#86AB47')}${flower(408, 486, '#FFE9E2')}</g>`; },
+    hero: () => `<ellipse cx="300" cy="420" rx="680" ry="200" fill="#C4DE8C"/><ellipse cx="1180" cy="420" rx="640" ry="190" fill="#D5E6A0"/>
+      ${[[500, 150], [566, 190], [636, 160], [812, 170], [884, 200], [950, 150]].map(([x, h], i) => pine(x, 300, h, i % 2, i)).join('')}
+      ${puff(row(300, 62, '#F4ABA6', 6, 1080, 84), 0)}${puff(row(352, 60, '#FFC6C2', 6, 1050, 84), 0)}${puff(row(402, 60, '#FFE0DA', 7, 1020, 80), 0)}
+      <path d="M-200 300C-40 226 160 236 300 290S500 372 620 420H-200Z" fill="#0F3D2E"/><path d="M-200 372C0 344 240 356 470 420H-200Z" fill="#1F5C43"/>
+      ${[[30, 330, 170, -22, '#6B8F3E'], [86, 336, 120, 8, '#86AB47'], [330, 330, 110, 18, '#6B8F3E'], [378, 346, 84, 40, '#86AB47']].map((a, i) => leaf(...a, i)).join('')}${flower(140, 262, '#FFBDBD')}
+      <path d="M0 420C300 372 1100 372 1440 420Z" fill="#6B8F3E"/>` };
+  $$('[data-scene]').forEach(s => s.innerHTML = S[s.dataset.scene]());
+  /* each product's world: whatever grows or drifts is lifted out into its own small picture, in the same place and order */
+  $$('.sc').forEach(s => {
+    const svg = (cls, vb, kids) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); e.setAttribute('viewBox', vb); e.setAttribute('class', cls); e.append(...kids); return e; };
+    const its = [...s.children].map(k => { const g = k.matches('.grow,.puff') ? k : k.querySelector('.grow,.puff'); if (!g) return { k };
+      const o = { k, i: g.style.getPropertyValue('--i'), kind: g.classList[0], at: /translate\(([\d.-]+) ([\d.-]+)/.exec(k.getAttribute('transform')) }; g.removeAttribute('class');
+      o.w = document.createElementNS('http://www.w3.org/2000/svg', 'g'); k.replaceWith(o.w); o.w.append(k); return o; });
+    its.forEach(o => { if (o.w) o.b = o.w.getBBox(); });
+    const box = document.createElement('div'); box.className = 'sc'; let st = null;
+    const put = (e, v) => { Object.entries(v).forEach(([n, x]) => e.style.setProperty('--' + n, x)); box.append(e); st = null; };
+    its.forEach(({ k, i, kind, at, b }) => {
+      if (b) { const e = svg('it ' + kind + (at ? ' leaf' : ''), [b.x, b.y, b.width, b.height].map(n => n.toFixed(1)).join(' '), [k]); if (at) e.style.transformOrigin = `${(at[1] - b.x) / b.width * 100}% ${(at[2] - b.y) / b.height * 100}%`;
+        put(e, { i, x: b.x - 300, y: 560 - b.y - b.height, w: b.width, h: b.height }); }
+      else if (k.matches('.fly')) { const e = document.createElement('i'), n = a => +k.getAttribute(a); e.className = 'fly'; e.style.animationDelay = k.style.animationDelay; put(e, { x: n('cx') - 300 - n('r'), y: 560 - n('cy') - n('r'), w: n('r') * 2 }); }
+      else { if (!st) { st = svg('st', '0 0 600 560', []); st.setAttribute('preserveAspectRatio', 'xMidYMax slice'); box.append(st); } st.append(k); } });
+    s.replaceWith(box); });
+  /* the parting leaves, clouds and trees: each side is a picture of its own, so opening slides two ready layers instead of redrawing the scene */
+  $$('.cv').forEach(l => { const r = l.cloneNode(true); l.after(r); [[l, 'cl'], [r, 'cr']].forEach(([s, me]) => { s.replaceChildren(...s.querySelector('.' + me).childNodes); s.classList.add(me); }); });
+  const fit = new ResizeObserver(e => e.forEach(q => { const u = Math.max(q.contentRect.width / 600, q.contentRect.height / 560).toFixed(3); if (q.target.u !== u) q.target.style.setProperty('--u', q.target.u = u); }));
+  $$('.arch').forEach(a => fit.observe(a));
+
+  /* hero: GOOD ENERGY is cut out of the page; scrolling dives through the O, then everything grows */
+  const hero = $('#top'), st = $('.dst'), cv = st.querySelector('canvas'), x = cv.getContext('2d'), ph = $('.dph'), world = $('.world'), tins = $('.dtins'), wk = $('.wkw'), logo = $('.dlogo'), gh = $('.gh'), sub = $('.dsub'), mk = st.querySelector('.mk'), run = world.querySelector('.run'), shade = $('.shade');
+  let W, H, D, G, top0 = 0, hh = 0, lastP = -1, fall = 0, wkEnd = 0;
+  /* a style is written only when it really changes, and nothing is measured while scrolling */
+  const memo = new Map(), css = (el, k, v) => { const id = memo.get(el) || memo.set(el, {}).get(el); if (id[k] !== v) el.style[k] = id[k] = v; };
+  function size() {
+    const r = hero.getBoundingClientRect(), w = st.clientWidth, h = st.clientHeight; top0 = r.top + scrollY; hh = r.height; wkEnd = wk.offsetTop + wk.offsetHeight * .97;
+    const mob = w <= 820 || w < h, d = Math.min(mob ? 1.75 : 1.5, devicePixelRatio || 1);
+    if (w !== W || h !== H || d !== D) { W = w; H = h; D = d; cv.width = Math.round(W * D); cv.height = Math.round(H * D); }
+    x.setTransform(1, 0, 0, 1, 0, 0); x.font = '800 100px "Baloo Bhaijaan 2"'; x.direction = 'ltr'; x.textAlign = 'left';
+    const L = mob ? ['GOOD', 'ENERGY'] : ['GOOD ENERGY'], ws = L.map(t => x.measureText(t).width), fs = Math.min(W * (mob ? .88 : .8) / Math.max(...ws) * 100, H * (mob ? .15 : .27)), lh = fs * .83, top = mob ? H * .2 + fs * .72 : H * .425;
+    G = { L, ws, fs, lh, top, ox: (W - ws[0] * fs / 100) / 2 + (x.measureText('G').width + x.measureText('O').width * .17) * fs / 100, oy: top - fs * .33 };
+    const f = Math.round(Math.max(24, (mob ? top + lh : top) - fs * .52 - wkEnd)); if (f !== fall) wk.style.setProperty('--fall', (fall = f) + 'px');
+    x.font = `800 ${fs}px "Baloo Bhaijaan 2"`; lastP = -1; tick();
+  }
+  function draw(p) {
+    if (p === lastP) return; lastP = p;
+    const z = eio(seg(p, .03, .58)), gone = seg(p, .5, .6);
+    css(cv, 'opacity', (1 - gone).toFixed(3)); css(cv, 'visibility', gone < 1 ? 'visible' : 'hidden');
+    if (gone < 1 && cv.z !== z + '/' + W + '/' + H + '/' + G.fs) { cv.z = z + '/' + W + '/' + H + '/' + G.fs; const { L, ws, fs, lh, top, ox, oy } = G, k = Math.pow(90, z);
+      x.setTransform(D, 0, 0, D, 0, 0); x.globalCompositeOperation = 'copy'; x.fillStyle = '#F3E7D3'; x.fillRect(0, 0, W, H);
+      x.translate(lerp(ox, W / 2, z), lerp(oy, H / 2, z)); x.scale(k, k); x.translate(-ox, -oy); x.globalCompositeOperation = 'destination-out'; x.fillStyle = '#000';
+      L.forEach((t, i) => x.fillText(t, (W - ws[i] * fs / 100) / 2, top + i * lh)); }
+    const out = eio(seg(p, .02, .26)), back = eo(seg(p, .62, .86)), away = out * (1 - back);
+    css(world, 'transform', `translateY(${(away * 130).toFixed(2)}%)`); css(tins, 'transform', `translateY(${(away * 62).toFixed(2)}vh)`); world.classList.toggle('up', p > (W <= 820 ? .6 : .7));   // phones: swapped while the hills are out of sight
+    css(run, 'transform', `translateX(${lerp(-260, W * .16, eo(seg(p, .74, 1))).toFixed(1)}px)`);
+    const s1 = 1 - seg(p, .02, .12), s2 = seg(p, .74, .88); css(logo, 'opacity', s1.toFixed(3)); css(logo, 'visibility', p > .12 ? 'hidden' : 'visible');
+    css(sub, 'opacity', Math.max(s1, s2).toFixed(3)); css(sub, 'visibility', s1 || s2 ? 'visible' : 'hidden'); css(sub, 'color', p > .4 ? '#F3E7D3' : '');
+    const g = eo(seg(p, .58, .8)); css(gh, 'opacity', g.toFixed(3)); css(gh, 'transform', `translateY(${((1 - g) * 70).toFixed(1)}px)`);
+    const up = eio(seg(p, .02, .24)); css(wk, 'transform', `translateY(${(up * -62).toFixed(2)}vh) rotate(${(up * 8).toFixed(2)}deg)`); css(wk, 'visibility', p > .24 ? 'hidden' : 'visible'); css(shade, 'opacity', s2.toFixed(3)); st.classList.toggle('fin', p > .4); wk.classList.toggle('still', p > .02);
+    css(ph, 'transform', `scale(${lerp(1.22, 1, eo(seg(p, .2, 1))).toFixed(4)})`); css(mk, 'display', p > .42 ? 'block' : 'none');
+  }
+  const flag = {}, body = (k, on) => { if (flag[k] !== on) document.body.classList.toggle(k, flag[k] = on); };
+  function tick() { const y = scrollY - top0, d = hh - H, p = d > 4 ? clamp(y / d) : 0, end = hh - y; body('attop', end > 0 && p < .1); body('inhero', end > 70); draw(end > -50 ? p : 1); }
+  size(); addEventListener('resize', size); addEventListener('scroll', tick, { passive: true }); document.fonts.load('800 100px "Baloo Bhaijaan 2"').then(() => { cv.z = ''; size(); });
+
+  /* doors: hover, tap or keyboard opens one; on phones each opens as it reaches the middle */
+  const doors = $$('.door'), wide = matchMedia('(min-width:821px) and (min-aspect-ratio:1/1)').matches;
+  const set = (d, on) => { d.classList.toggle('open', on); d.querySelector('button').setAttribute('aria-expanded', on);  };
+  const only = d => doors.forEach(q => set(q, q === d)); doors.forEach(d => set(d, false));
+  const show = d => wide ? only(d) : set(d, true);   // passing over is enough; tap and keyboard focus do the same
+  doors.forEach(d => { d.addEventListener('pointerenter', () => show(d)); d.querySelector('button').onclick = () => show(d); d.addEventListener('focusin', () => show(d)); });
+  if (wide) new IntersectionObserver((e, o) => { if (!e.some(q => q.isIntersecting)) return; o.disconnect(); doors.forEach((d, i) => setTimeout(() => d.classList.add('peek'), RM ? 0 : 150 + i * 170)); setTimeout(() => { doors.forEach(d => d.classList.remove('peek')); if (!doors.some(d => d.classList.contains('open'))) only(doors[0]); }, RM ? 0 : 1250); }, { threshold: .45 }).observe($('.drow'));
+  else { const io = new IntersectionObserver(e => e.forEach(q => { if (q.isIntersecting) set(q.target, true); }), { rootMargin: '-28% 0px -28% 0px', threshold: .3 }); doors.forEach(d => io.observe(d)); }
+
+  /* anything moving on its own rests while it is off screen */
+  const rest = new IntersectionObserver(e => e.forEach(q => { q.target.classList.toggle('rest', !q.isIntersecting); if (!wide && !q.isIntersecting && q.target.matches('.door')) set(q.target, false); }), { rootMargin: '80px' });
+  [...doors, ...$$('#top,#names,#why,#quiz,#end')].forEach(q => { q.classList.add('rest'); rest.observe(q); });
+
+  const nm = $('#names'); new IntersectionObserver((e, o) => { if (e.some(q => q.isIntersecting)) { nm.classList.add('go'); o.disconnect(); } }, { rootMargin: '0px 0px -30% 0px' }).observe($('.tags'));
+
+  /* quiz card: acts out the three steps twice, then rests */
+  const qz = $('#quiz'); let tm = 0;
+  if (!RM) new IntersectionObserver(e => { if (!e[0].isIntersecting) { clearTimeout(tm); tm = 0; return; } if (tm) return; let n = 0; const T = [4400, 3000, 3600];
+    (function go() { qz.dataset.step = n % 3 + 1; if (n < 5) tm = setTimeout(go, T[n++ % 3]); })(); }, { threshold: .35 }).observe(qz);
+})();
+/* ---- after-film sections: scroll progress, word reveal, rail, FAQ ---- */
+(() => {
+  const $$ = q => [...document.querySelectorAll(q)];
+  const RMp = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // split the brand paragraph into words; *text* marks highlighted words
+  $$('[data-words]').forEach(el => {
+    const parts = el.textContent.split(/(\*[^*]+\*)/).filter(Boolean); el.textContent = '';
+    parts.forEach(pt => { const hl = pt.startsWith('*'); pt.replace(/\*/g, '').split(/\s+/).filter(Boolean).forEach(w => {
+      const sp = document.createElement('span'); sp.textContent = w + ' '; if (hl) sp.className = 'hl'; el.appendChild(sp); }); });
+  });
+  const secs = $$('[data-prog]'), words = $$('#about .reveal span'), rail = document.querySelector('#why .rail'), why = document.querySelector('#why');
+  const mark = document.querySelector('#top .mk'), hero = document.getElementById('top'), dark = $$('[data-dark], #names').filter(d => d !== mark);
+  function setDist() { if (rail) why.style.setProperty('--dist', Math.max(0, rail.scrollWidth - innerWidth) + 'px'); }
+  addEventListener('resize', setDist); setDist(); addEventListener('load', setDist);
+  /* Scrolling only reads scrollY: section positions are measured once and again only when the page size changes.
+     Each moving part gets its own --p, held still outside the stretch where it really moves, so a scroll step
+     restyles one or two elements instead of the whole section. */
+  const num = (el, v) => parseFloat(getComputedStyle(el).getPropertyValue(v)) || 0, parts = new Map();
+  const part = (sec, q, ranges) => $$(sec + ' ' + q).forEach(el => { const k = document.querySelector(sec); parts.has(k) || parts.set(k, []); parts.get(k).push({ el, r: ranges(el), v: null }); });
+  part('#about', '.ghost-word', () => [[0, 1]]);
+  part('#about', '.disc', () => [[0, .667]]);
+  part('#about', '.stem', () => [[0, .77]]);
+  part('#about', '.lv', el => { const t = num(el, '--t'); return [[t / 1.3, (t + .2) / 1.3]]; });
+  part('#about', '.atin', () => [[0, .25]]);
+  const hold = (p, r) => { let best = 0; for (const [a, z] of r) { if (p >= a && p <= z) return p; if (p > z) best = Math.max(best, z); } return best; };
+  const about = document.getElementById('about'), quiz = document.getElementById('quiz'), navEl = document.querySelector('.nav');
+  const pos = new Map(), all = new Set([...secs, ...dark, quiz, hero]); let nv = '', lit0 = -1;
+  function measure() { const y = scrollY; all.forEach(el => { const r = el.getBoundingClientRect(), pin = el.querySelector(':scope > .pin, :scope > .wrap'); pos.set(el, { top: r.top + y, h: r.height, pin: pin ? pin.offsetHeight : innerHeight }); }); tick(); }
+  function tick() {
+    const H = innerHeight, y = scrollY, at = el => { const m = pos.get(el); return m.top - y < 50 && m.top + m.h - y > 50; };
+    secs.forEach(sec => {
+      const m = pos.get(sec), top = m.top - y; if (top + m.h < -H || top > 2 * H) return;
+      const p = Math.max(0, Math.min(1, sec.dataset.prog === 'sticky' ? (m.h - m.pin > 0 ? -top / (m.h - m.pin) : 0) : (H - top) / (m.h + H * .4)));
+      (parts.get(sec) || []).forEach(q => { const v = hold(p, q.r).toFixed(4); if (v !== q.v) q.el.style.setProperty('--p', q.v = v); });
+      if (sec === about && words.length) {
+        const n = words.length, lit = RMp ? n : Math.round(Math.max(0, Math.min(1, p * 1.35 - .08)) * n);
+        if (lit !== lit0) { words.forEach((w, i) => w.classList.toggle('on', i < lit)); lit0 = lit; }
+      }
+    });
+    const dk = dark.some(at) || (mark.style.display === 'block' && at(hero)), c = dk ? '#0F3D2E' : at(quiz) ? '#FFDCD6' : '#F3E7D3';
+    if (dk !== window.__navDark) document.body.classList.toggle('dark', window.__navDark = dk);
+    if (c !== nv) navEl.style.setProperty('--nv', nv = c);
+  }
+  measure(); new ResizeObserver(measure).observe(document.body); addEventListener('load', measure);
+  addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick();
+  
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .2 });
+  $$('.rv2').forEach(el => io.observe(el));
+  $$('.qa button').forEach(b => b.addEventListener('click', () => {
+    const qa = b.parentElement, open = !qa.classList.contains('open');
+    $$('.qa.open').forEach(o => { o.classList.remove('open'); o.querySelector('button').setAttribute('aria-expanded', 'false'); });
+    qa.classList.toggle('open', open); b.setAttribute('aria-expanded', String(open));
+  }));
+})();
+/* ---- shop entrance, nav menu, floating shop button ---- */
+(() => {
+  const shop = document.getElementById('products'), nav = document.querySelector('.nav'), btn = document.querySelector('.menu-btn'), fab = document.querySelector('.fab');
+  new IntersectionObserver(es => es.forEach(e => shop.classList.toggle('in', shop.classList.contains('in') || e.intersectionRatio > .12)), { threshold: [0, .12, .3] }).observe(shop);
+  const close = () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+  btn.addEventListener('click', e => { e.stopPropagation(); const o = !nav.classList.contains('open'); nav.classList.toggle('open', o); btn.setAttribute('aria-expanded', String(o)); });
+  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', close));
+  // switching language lands on the section you were reading
+  document.querySelector('.lang').addEventListener('click', e => { const now = [...document.querySelectorAll('section[id]')].filter(q => q.getBoundingClientRect().top < innerHeight * .5).pop(); e.currentTarget.hash = now && now.id !== 'top' ? now.id : ''; });
+  document.addEventListener('click', e => { if (!e.target.closest('.nav')) close(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  // the floating button shows during the story and steps aside once the products are near
+  let a = 0, z = 0, was; const Q = document.getElementById('quiz'), N = document.getElementById('names');
+  function fabTick() { const H = innerHeight, y = scrollY, h = a - y > H * .4 || z - y < H * 1.1; if (h !== was) fab.classList.toggle('hide', was = h); }
+  new ResizeObserver(() => { a = N.getBoundingClientRect().top + scrollY; z = Q.getBoundingClientRect().top + scrollY; fabTick(); }).observe(document.body);
+  addEventListener('scroll', fabTick, { passive: true });
+})();
+/* ---- smooth wheel scrolling (Lenis-style, written here: no outside script) ----
+   Mouse wheels jump ~100px per notch; this eases the page toward the wheel target
+   so every scroll-driven animation glides. Touch screens keep native scrolling. */
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || matchMedia('(hover: none)').matches) return;
+  const root = document.documentElement; root.style.scrollBehavior = 'auto';
+  let target = scrollY, cur = scrollY, running = false, lastT = 0, pad = -1e4;
+  const max = () => root.scrollHeight - innerHeight;
+  function step(t) {
+    const dt = lastT ? Math.min(.05, (t - lastT) / 1000) : 1 / 60; lastT = t;
+    cur += (target - cur) * (1 - Math.pow(.87, dt * 60));   // same feel at 60Hz and 120Hz
+    if (Math.abs(target - cur) < .4) cur = target;
+    scrollTo(0, cur);
+    if (cur !== target && running) requestAnimationFrame(step); else { running = false; lastT = 0; }
+  }
+  const go = () => { if (!running) { running = true; cur = scrollY; requestAnimationFrame(step); } };
+  const stop = () => { running = false; target = cur = scrollY; };
+  addEventListener('wheel', e => {
+    if (e.ctrlKey) return;                                          // keep pinch / ctrl-zoom
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;            // sideways swipes (card row)
+    // a mouse wheel moves in whole notches; anything else is a touchpad, already smooth, and stays native for the whole swipe
+    const now = performance.now(); if (e.deltaMode === 0 && (Math.abs(e.deltaY) < 50 || (e.wheelDeltaY || 0) % 120 || now - pad < 160)) { pad = now; stop(); return; }
+    e.preventDefault();
+    const d = e.deltaMode === 1 ? e.deltaY * 40 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY;
+    target = Math.max(0, Math.min(max(), (running ? target : scrollY) + d));
+    go();
+  }, { passive: false });
+  addEventListener('keydown', stop); addEventListener('pointerdown', stop);   // keys and scrollbar stay native
+  addEventListener('scroll', () => { if (!running) target = cur = scrollY; }, { passive: true });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const el = document.querySelector(a.getAttribute('href')); if (!el) return;
+    e.preventDefault(); cur = scrollY;
+    target = Math.max(0, Math.min(max(), el.getBoundingClientRect().top + scrollY)); go();
+  });
+})();
+</script>
+</body>
+</html>

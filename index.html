@@ -3,13 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mossy Matcha · GOOD ENERGY GROWS HERE</title>
+<title>موسي ماتشا | Mossy Matcha</title>
 <link rel="icon" href="assets/logo.webp">
-<meta name="description" content="Mossy Matcha · ماتشا يابانية فاخرة بثلاث شخصيات: Cloud وGrove وWild. اكتشف الماتشا الخاصة بك.">
+<meta name="description" content="موسي ماتشا: ماتشا يابانية فاخرة بثلاث شخصيات: Cloud وGrove وWild. اكتشف الماتشا الخاصة بك.">
 <meta name="theme-color" content="#0F3D2E">
 <link rel="canonical" href="https://store.mossymatcha.com/">
-<meta property="og:title" content="Mossy Matcha | ماتشا يابانية فاخرة">
-<meta property="og:description" content="ثلاث أنواع: Cloud وGrove وWild. اكتشف الماتشا الخاصة بك.">
+<link rel="alternate" hreflang="ar" href="https://store.mossymatcha.com/">
+<link rel="alternate" hreflang="en" href="https://store.mossymatcha.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://store.mossymatcha.com/">
+<meta property="og:title" content="موسي ماتشا | ماتشا يابانية فاخرة">
+<meta property="og:site_name" content="موسي ماتشا">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="ناعمة، متوازنة، أو غنية؟ اكتشف الماتشا الخاصة بك.">
 <meta property="og:image" content="https://store.mossymatcha.com/assets/share.jpg">
 <meta property="og:url" content="https://store.mossymatcha.com/">
 <!-- Same fonts as Mossy-Matcha-Site-B.html. For production, self-host these files instead of Google Fonts. -->
@@ -123,7 +130,6 @@ body.dark .nav{color:var(--cream)}body.dark .nav .pill{background:var(--cream);c
 .card .meter{max-width:calc(220*var(--u));margin-inline:auto}
 .card .row{max-width:calc(240*var(--u));margin-inline:auto}
 
-
 /* ---- reorder: shop is its own section after the market names ---- */
 #s5{height:0}
 #shop{position:relative;inset:auto;opacity:1;pointer-events:auto;height:100vh;height:100dvh;min-height:620px;overflow:hidden;z-index:auto;
@@ -152,7 +158,6 @@ body.dark .nav .menu a.pill{background:var(--forest);color:var(--cream)}
   #shop .note{display:none}
 }
 
-
 /* ---- quiz callout ---- */
 #quiz{background:#FFDCD6;padding:16vh 6vw;overflow:hidden}
 #quiz .qwrap{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center}
@@ -174,15 +179,13 @@ body.dark .nav .menu a.pill{background:var(--forest);color:var(--cream)}
 #quiz .res img{width:54px;height:auto;animation:qbob 3s ease-in-out infinite}
 #quiz .res span{font-weight:800;display:grid}#quiz .res small{font-weight:500;opacity:.7}
 @keyframes qbob{50%{transform:translateY(-6px) rotate(-4deg)}}
-#names .qlink{margin-top:2em;opacity:clamp(0, (var(--p) - .9) * 12, 1)}
-#names .qlink a{color:var(--lime);font-weight:800;border-bottom:2px solid var(--lime);padding-bottom:2px}
+
 @media (max-width:820px),(max-aspect-ratio:1/1){
   #quiz{padding:12vh 7vw}
   #quiz .qwrap{grid-template-columns:1fr;gap:8vh}
   #quiz .big-btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){#quiz .opt,#quiz .res img{animation:none}}
-
 
 @media (max-width:520px){.nav .lnk[href="#names"]{display:none}.nav .lnk{font-size:13px}.nav .pill{padding:0 12px;font-size:12px}.nav .logo img{height:32px}}
 /* ---- «محتار؟» buttons ---- */
@@ -200,7 +203,6 @@ body.dark .nav .menu a.pill{background:var(--forest);color:var(--cream)}
   .cta .p,.cta .g{height:calc(46*var(--u));padding:0 calc(20*var(--u));font-size:calc(14*var(--u))}
   .fab a{height:40px;padding:0 16px;font-size:14px}
 }
-
 
 /* ---- nav links as soft coloured pills ---- */
 .nav .lnk{height:max(30px,calc(36*var(--n)));padding:0 max(14px,calc(18*var(--n)));border-radius:99px;display:inline-flex;align-items:center;font-weight:700;transition:transform .25s,box-shadow .25s}
@@ -282,28 +284,6 @@ body.dark .nav .menu a.pill{background:var(--forest);color:var(--cream)}
 #about .art .atin{position:absolute;width:36%;left:32%;bottom:7%;transform:translateY(calc((1 - min(1, var(--p,0) * 4)) * 40%)) rotate(-4deg);opacity:min(1, calc(var(--p,0) * 5));filter:drop-shadow(0 18px 18px rgba(15,61,46,.25))}
 
 /* -- 2 · Market names (sticky, scroll-driven) -- */
-#names{height:330vh;background:var(--forest);color:var(--cream)}
-#names .pin{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;display:grid;place-items:center}
-#names .intro{position:absolute;top:13vh;inset-inline:0;text-align:center;opacity:calc(1 - clamp(0, (var(--p) - .42) * 6, 1))}
-#names .intro .h2{color:var(--cream)}
-#names .intro p{opacity:.75;max-width:34em;margin:auto}
-#names .tag{position:absolute;left:var(--x);top:var(--y);font-family:'Baloo Bhaijaan 2';font-weight:800;font-size:var(--fs,clamp(26px,3.6vw,64px));white-space:nowrap;direction:ltr;color:transparent;-webkit-text-stroke:1.5px rgba(243,231,211,.75);
-  opacity:calc(clamp(0, (var(--p) - var(--a)) * 8, 1) * (1 - clamp(0, (var(--p) - .6) * 5, 1) * .85));
-  transform:translate(-50%,-50%) translateY(calc(var(--dy) * (1 - clamp(0, (var(--p) - var(--a)) * 4, 1)) + clamp(0, (var(--p) - .6) * 5, 1) * 60px)) rotate(var(--r,0deg));
-  filter:blur(calc(clamp(0, (var(--p) - .62) * 5, 1) * 6px))}
-#names .tag[lang=ar]{direction:rtl;font-family:'Noto Kufi Arabic';font-weight:700}
-#names .tag::after{content:'';position:absolute;left:-6%;right:-6%;top:52%;height:.09em;min-height:3px;background:var(--coral);border-radius:9px;transform-origin:left center;
-  transform:rotate(-3deg) scaleX(clamp(0, (var(--p) - .48 - var(--a) * .25) * 9, 1))}
-#names .tag[lang=ar]::after{transform-origin:right center}
-#names .answer{position:relative;text-align:center;max-width:980px;padding:0 6vw;opacity:clamp(0, (var(--p) - .62) * 6, 1);transform:translateY(calc((1 - clamp(0, (var(--p) - .62) * 6, 1)) * 40px)) scale(calc(.96 + clamp(0, (var(--p) - .62) * 6, 1) * .04))}
-#names .answer .h2{color:var(--cream);font-family:'Noto Kufi Arabic';font-weight:800;font-size:clamp(34px,4.4vw,72px)}
-#names .answer .h2 b{color:var(--lime)}
-#names .answer p{opacity:.8;max-width:36em;margin:0 auto 1.6em;line-height:1.9}
-#names .trio{display:flex;justify-content:center;gap:clamp(18px,4vw,64px);flex-wrap:wrap}
-#names .trio div{opacity:clamp(0, (var(--p) - var(--b)) * 8, 1);transform:translateY(calc((1 - clamp(0, (var(--p) - var(--b)) * 8, 1)) * 24px))}
-#names .trio .script{font-family:'Kaushan Script';font-size:clamp(30px,3vw,48px);display:block}
-#names .trio small{opacity:.75}
-
 /* -- 3 · Why Mossy (pinned horizontal rail on desktop) -- */
 #why{height:400vh;background:#FBEFE4}
 #why .pin{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
@@ -366,8 +346,6 @@ body.dark .nav .menu a.pill{background:var(--forest);color:var(--cream)}
   #about .art{max-width:min(230px,30vh);order:-1}
   #about .reveal{font-size:clamp(16px,4.3vw,20px)}
   #about .ghost-word{font-size:34vw;top:4vh}
-  #names{height:300vh}
-  #names .tag{--fs:clamp(17px,5.6vw,28px);left:calc(21% + var(--x) * .58)}
   #why{height:auto}
   #why .pin{position:relative;height:auto;padding:14vh 0 10vh}
   #why .bar{display:none}
@@ -489,7 +467,7 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
 
 /* small fixes carried over from the audit */
 .menu{visibility:hidden}.nav.open .menu{visibility:visible}
-#names .intro{padding-inline:7vw}.card h5 small{color:var(--deep)}
+.card h5 small{color:var(--deep)}
 
 @media (max-width:820px),(max-aspect-ratio:1/1){
   .dlogo{top:62px;height:min(8.4vh,84px)}.wkw{right:2vw;height:30vh;top:-11vh}.gh{top:22vh;font-size:15.6vw}.dsub{top:46vh}.dsub .bt{padding:0 1.15em;font-size:15px;min-height:48px}
@@ -505,38 +483,63 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
 /* finger-sized targets */
 .nav .ico{position:relative}.nav .ico::after{content:'';position:absolute;inset:-12px -8px}
 #end .foot a{display:inline-flex;align-items:center;min-height:44px}
-.eyebrow{font-size:max(13px,.8em);letter-spacing:0}#names small{font-size:max(13px,1em)}
+.eyebrow{font-size:max(13px,.8em);letter-spacing:0}
 @media (min-width:821px) and (max-width:1180px){.pl li{display:grid;gap:4px;justify-items:start}.pl li>i{width:100%}.pl ul{width:min(100%,220px)}.pl .bt{width:min(100%,220px)}}
 @media (max-height:500px) and (orientation:landscape){.dsub{gap:8px}.dsub .bt{min-height:44px}.dsub p{font-size:15px}.dlogo{display:none}body.attop .nav .logo{opacity:1;visibility:visible}.door .tn{top:50%}}
-/* market names: the label is a button that glides down to the struck-out words */
-#names{position:relative}#names .tag::after{transform:rotate(-3deg) scaleX(clamp(0, (var(--p) - .4 - var(--a) * .2) * 9, 1))}
-#names .tag{opacity:calc(clamp(0, (var(--p) - var(--a)) * 8, 1) * (1 - clamp(0, (var(--p) - .62) * 9, 1)))}#names .intro{opacity:calc(1 - clamp(0, (var(--p) - .59) * 9, 1))}
-#names .qlink a{display:inline-block;padding-block:8px 4px}
-#marks{position:absolute;top:134vh;width:1px;height:1px}
-#names .eyebrow{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;font-family:var(--fh);font-size:17px;transition:transform .25s,background .25s}#names .eyebrow::after{content:'↓';font-size:18px;animation:nudge 2.4s ease-in-out infinite}#names .eyebrow:hover{background:var(--coral);transform:translateY(-2px)}
+/* what sets us apart: one short screen. The trade names pop in, get crossed out, and the answer steps in; it plays by itself, so nobody has to scroll through it */
+#names{background:var(--forest);color:var(--cream);padding:clamp(84px,13vh,150px) 5vw clamp(64px,10vh,120px)}
+.nmw{max-width:1240px;margin:auto;display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,5vw,90px);align-items:center}
+#names .h2{color:var(--cream);font-family:var(--fh);font-weight:800;margin:.35em 0 .5em}#names .nml .h2{font-size:clamp(30px,3.4vw,52px)}#names .answer .h2{font-size:clamp(31px,3.8vw,60px);line-height:1.3;margin-top:0}#names .answer b{color:var(--lime)}
+.tags{display:flex;flex-wrap:wrap;gap:14px 26px}
+#names .tag{position:relative;font-family:var(--fh);font-weight:800;font-size:clamp(20px,2.3vw,36px);line-height:1.25;white-space:nowrap;direction:ltr;color:rgba(243,231,211,.85);opacity:0;transform:translateY(26px) rotate(var(--r)) scale(.8)}
+#names .tag[lang=ar]{direction:rtl}
+#names .tag::after{content:'';position:absolute;inset:52% -5% auto;height:4px;background:var(--coral);border-radius:9px;transform-origin:100% 50%;transform:rotate(-3deg) scaleX(0)}
+.go .tag{animation:tagin .55s calc(var(--i)*70ms) cubic-bezier(.3,1.5,.5,1) forwards,tagout .5s calc(1.45s + var(--i)*70ms) forwards}.go .tag::after{animation:strike .35s calc(1s + var(--i)*70ms) var(--ease) forwards}
+@keyframes tagin{to{opacity:1;transform:rotate(var(--r))}}@keyframes tagout{from{opacity:1}to{opacity:.5}}@keyframes strike{to{transform:rotate(-3deg)}}
+#names .answer>*{opacity:0;transform:translateY(28px)}.go .answer>*{opacity:1!important;transform:none!important;transition:opacity .6s 1.5s,transform .8s 1.5s var(--ease)}.go .answer>p{transition-delay:1.65s}.go .answer>.trio{transition-delay:1.8s}
+#names .answer p{max-width:34em;line-height:1.9;color:#dcd6bf}
+.trio{display:flex;gap:clamp(18px,3vw,48px);margin-top:1.3em}.trio .script{font-family:'Kaushan Script';font-size:clamp(28px,2.8vw,44px);display:block;line-height:1.3}.trio small{font-size:14px;color:#dcd6bf}
+@media (max-width:820px){#names{padding:84px 24px 56px}.nmw{grid-template-columns:minmax(0,1fr);gap:26px;text-align:center}.tags{justify-content:center;gap:8px 20px}#names .tag{font-size:clamp(18px,5.4vw,24px)}.trio{justify-content:center}}
 .nav .lnk[href="#about"]{background:#FBF6EC;color:var(--forest)}
-@media (max-width:820px){#marks{top:117vh}
- #names .tag{--fs:clamp(19px,6.2vw,30px);left:var(--l)!important;top:var(--t)!important}
- #names .tag:nth-of-type(1){--l:31%;--t:51%}#names .tag:nth-of-type(2){--l:71%;--t:47.5%}#names .tag:nth-of-type(3){--l:25%;--t:63%}#names .tag:nth-of-type(4){--l:36%;--t:78%}#names .tag:nth-of-type(5){--l:54%;--t:57%}#names .tag:nth-of-type(6){--l:77%;--t:64%}#names .tag:nth-of-type(7){--l:28%;--t:70.5%}#names .tag:nth-of-type(8){--l:64%;--t:84.5%}#names .tag:nth-of-type(9){--l:72%;--t:72%}
-.nav .lnk[href="#about"]{display:none}}
+/* language switch, and what mirrors in the left-to-right page */
+.nav .lnk.lang{background:none;border:1.5px solid currentColor;color:inherit;position:relative}.nav .lnk.lang::after{content:'';position:absolute;inset:-6px}.lang .ls{display:none}
+[dir=ltr] .pl u{transform-origin:0 50%}[dir=ltr] #names .tag::after{transform-origin:0 50%}[dir=ltr] .wkw{right:auto;left:13vw}[dir=ltr] .doors .pl h3 span{font-family:var(--fh);font-weight:700;font-size:17px}
+[dir=ltr] .qwk{left:auto;right:0;scale:-1 1}
+@media (max-width:820px){[dir=ltr] .wkw{left:2vw}}
+@media (min-width:600px) and (max-width:1000px){[dir=ltr] .wkw{left:8vw}}
+.mcart{display:none!important}
+/* phones: all four entries fit the bar; the bag moves into the menu */
+@media (max-width:520px){.nav .right{gap:6px}.nav .right>.ico:not(.menu-btn){display:none}.mcart{display:flex!important}.nav .right>a{white-space:nowrap}.nav .lnk{font-size:12.5px!important;padding:0 9px!important;height:34px}.nav :not(.menu)>.pill{font-size:12.5px!important;padding:0 10px!important}.nav .logo img{height:29px!important}}
+@media (max-width:402px){.nav{padding-inline:8px!important}.nav .right{gap:5px}.nav .lnk{font-size:11.5px!important;padding:0 7px!important}.nav :not(.menu)>.pill{font-size:11.5px!important;padding:0 8px!important}.nav .logo img{height:25px!important}}
+@media (max-width:520px){.lang .lf{display:none}.lang .ls{display:inline}.nav .lnk.lang{padding:0 6px!important;min-width:30px;justify-content:center}}
+@media (max-width:386px){.nav .right>.lnk[href="#products"]{display:none}}
+@media (max-width:345px){.nav .lnk[href="#about"]{display:none}}
 /* phones: the photo is lifted so the splash lands between the buttons and the tins, and the plate's edge stays out */
-@media (max-aspect-ratio:3/4){.dph{background-size:auto,auto 126%;background-position:0 0,66% 0}}
+@media (max-aspect-ratio:3/4){:root{--pic:url(assets/matcha-m.webp)}.dph{background-size:auto,auto 126%;background-position:0 0,65.5% 0}.bowl{background-position:50% 62%;background-size:100%}}
 /* smoothness: nothing off screen keeps moving, and no blur is recomputed while scrolling */
 .rest,.rest *,.rest *::before,.rest *::after{animation-play-state:paused!important}
-#names .tag{filter:none!important;will-change:transform,opacity}#names .answer{will-change:transform,opacity}.door .tn,.dleaf{will-change:transform}
+.door .tn,.dleaf{will-change:transform}
 .nav :not(.menu)>.pill{animation-iteration-count:3!important}
 @media (max-width:820px){#grain{display:none}.sway,.fly{animation:none!important}.bz,.rvb,.in .bz,.vis .rvb{filter:none!important}
  .nav::before{backdrop-filter:none;-webkit-backdrop-filter:none;-webkit-mask:none;mask:none;background:linear-gradient(var(--nv,var(--cream)) 60%,transparent)}body.inhero .nav::before{opacity:0}
  .fab{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--cream)}}
-.marq{overflow:hidden}.marq div,.door .run,.qwk,.sc,.ghost-word,#names .trio div{will-change:transform}
+.marq{overflow:hidden}.marq div,.door .run,.qwk,.sc,.ghost-word{will-change:transform}
 /* the nav pill's ring grows as a layer of its own instead of repainting the bar */
 .nav :not(.menu)>.pill,.nav>.pill{animation:none!important;position:relative}
 .nav :not(.menu)>.pill::after,.nav>.pill::after{content:'';position:absolute;inset:-11px;border:11px solid var(--coral);border-radius:99px;pointer-events:none;opacity:0;animation:ring 5s 1.5s 3}
 @keyframes ring{0%{transform:scale(.86,.7);opacity:.6}22%,100%{transform:none;opacity:0}}
-/* phones: pinned screens keep one height while the browser bar slides away, and the drawings inside the scenes hold still (doors, tins and the cheetah still move) */
-@media (max-width:820px){#names .pin,#about .wrap,#why .pin{height:100svh}#end{min-height:100svh}
- .grow,.puff,.world .grow,.world.up .grow{transition:none}.door .grow,.door .puff{transform:none}.door{transition:none}.dleaf{transition:transform 1s cubic-bezier(.45,.05,.2,1)}.open .dleaf.l,.open .dleaf.r{filter:none}}
-@media (prefers-reduced-motion:reduce){.nav .pill::after{animation:none!important}.cue i,#names .eyebrow::after{animation:none!important}.dp{display:none}.dive{height:100vh}.pl u,.dleaf,.door,.sc,.door .tn,.mo,.grow,.puff,.steps li,#quiz .qcard,.qwk,.qt img{transition:none!important}#quiz .qwk,#quiz .opt,.door .run,.fly,.sway{animation:none!important}.cl,.cr{transition:none!important}#quiz .qwk{transform:translate(-52px,-52px) rotate(158deg)}#quiz .steps li{opacity:1}}
+/* every cloud, tree and leaf in a product's world is a small picture of its own, so all of them can grow and move without redrawing the scene */
+.sc>*{position:absolute}.sc>.st{inset:0;width:100%;height:100%}
+.it{left:calc(50% + var(--x)*var(--u,1)*1px);bottom:calc(var(--y)*var(--u,1)*1px);width:calc(var(--w)*var(--u,1)*1px);height:calc(var(--h)*var(--u,1)*1px);overflow:visible}
+.it.leaf{transform:scale(.2)}.open .it.leaf{transform:none}.sc .fly{width:calc(var(--w)*1px);height:calc(var(--w)*1px);border-radius:50%;background:#E8F5A8;left:calc(50% + var(--x)*var(--u,1)*1px);bottom:calc(var(--y)*var(--u,1)*1px)}
+.open .it.puff{animation:drift 6s calc(var(--i)*-1.7s) ease-in-out infinite alternate}.open .it.grow{animation:lean 4.5s calc(var(--i)*-.8s) ease-in-out infinite alternate}
+@keyframes drift{from{translate:-9px 0}to{translate:9px -3px}}@keyframes lean{from{rotate:-1.8deg}to{rotate:1.8deg}}
+.open .tn{animation:bob 3.6s 1.2s ease-in-out infinite alternate}@keyframes bob{to{translate:0 -7px}}
+@media (max-width:820px){.open .cl{transform:translateX(calc(-205px*var(--u,1))) rotate(-9deg)}.open .cr{transform:translateX(calc(205px*var(--u,1))) rotate(9deg)}.wild.open .cl{transform:translateX(calc(-232px*var(--u,1))) rotate(-9deg)}.wild.open .cr{transform:translateX(calc(232px*var(--u,1))) rotate(9deg)}.cl,.cr{animation:lean 5s ease-in-out infinite alternate}.cr{animation-delay:-2.4s}.sc .fly{animation:tw 2.4s ease-in-out infinite alternate!important}}
+/* phones: pinned screens keep one height while the browser bar slides away, and the opening landscape holds still */
+@media (max-width:820px){#about .wrap,#why .pin{height:100svh}#end{min-height:100svh}
+ .world .grow,.world.up .grow,.world .puff{transition:none}.door{transition:none}.dleaf{transition:transform 1s cubic-bezier(.45,.05,.2,1)}.open .dleaf.l,.open .dleaf.r{filter:none}}
+@media (prefers-reduced-motion:reduce){.nav .pill::after{animation:none!important}.cue i,.it,.cl,.cr,.door .tn,#names .tag,#names .tag::after{animation:none!important}#names .tag{opacity:.5;transform:none}#names .tag::after{transform:rotate(-3deg)}#names .answer>*{opacity:1;transform:none;transition:none!important}.dp{display:none}.dive{height:100vh}.pl u,.dleaf,.door,.sc,.door .tn,.mo,.grow,.puff,.steps li,#quiz .qcard,.qwk,.qt img{transition:none!important}#quiz .qwk,#quiz .opt,.door .run,.fly,.sway{animation:none!important}.cl,.cr{transition:none!important}#quiz .qwk{transform:translate(-52px,-52px) rotate(158deg)}#quiz .steps li{opacity:1}}
 </style>
 </head>
 <body class="attop">
@@ -547,18 +550,20 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
   <a class="logo" href="#top"><img src="assets/logo.webp" alt="Mossy Matcha"></a>
   <div class="right">
     <a class="lnk" href="#about">إيش موسي</a>
-    <a class="lnk" href="#names">ليش موسي</a>
+    <a class="lnk" href="#names">إيش يميزنا</a>
     <a class="lnk" href="#products">المنتجات</a>
     <a class="pill" href="https://quiz.mossymatcha.com/">محتار وش تختار؟</a>
+    <a class="lnk lang" href="en/" lang="en" hreflang="en"><span class="lf">English</span><span class="ls">EN</span></a>
     <a class="ico" href="https://mossymatcha.com/cart" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M5.5 9h13l-1.2 11h-10.6z"/><path d="M8.7 9V7.2a3.3 3.3 0 0 1 6.6 0V9"/></svg></a>
     <button class="ico menu-btn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24"><path class="m1" d="M3 6.5h18"/><path class="m2" d="M3 12h18"/><path class="m3" d="M3 17.5h18"/></svg></button>
   </div>
   <nav id="menu" class="menu" aria-label="القائمة">
     
-    <a href="#names">ليش موسي<small>ما عندنا درجات</small></a>
-    <a href="#products">المنتجات<small>تسوّق الماتشا</small></a>
     <a href="#about">إيش موسي</a>
+    <a href="#names">إيش يميزنا<small>ما عندنا درجات</small></a>
+    <a href="#products">المنتجات<small>تسوّق الماتشا</small></a>
     <a href="#faq">أسئلة شائعة</a>
+    <a class="mcart" href="https://mossymatcha.com/cart">السلة</a>
     <a class="pill" href="https://quiz.mossymatcha.com/">منت عارف وش تبي؟</a>
   </nav>
 </header>
@@ -599,29 +604,13 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
 <!-- ================= after the film ================= -->
 <div class="post">
 
-<section id="names" data-prog="sticky">
-  <i id="marks" aria-hidden="true"></i>
-  <div class="pin">
-    <div class="intro"><a class="eyebrow" href="#marks">مسميات السوق</a><h2 class="h2">كثرة المسميات تحيّر.</h2><p>عالم الماتشا مليان درجات وأسماء… وأغلبها مسميات تجارية بس.</p></div>
-    <span class="tag" lang="en" style="--x:22%;--y:46%;--a:0.04;--dy:50px;--r:-4deg">CEREMONIAL</span>
-    <span class="tag" lang="en" style="--x:78%;--y:44%;--a:0.08;--dy:-40px;--r:3deg">PREMIUM</span>
-    <span class="tag" lang="en" style="--x:14%;--y:66%;--a:0.12;--dy:40px;--r:2deg">CULINARY</span>
-    <span class="tag" lang="en" style="--x:24%;--y:86%;--a:0.16;--dy:-50px;--r:-3deg">BARISTA GRADE</span>
-    <span class="tag" lang="ar" style="--x:50%;--y:54%;--a:0.2;--dy:30px;--r:0deg">احتفالية</span>
-    <span class="tag" lang="en" style="--x:88%;--y:62%;--a:0.24;--dy:40px;--r:5deg">GRADE A</span>
-    <span class="tag" lang="ar" style="--x:36%;--y:72%;--a:0.27;--dy:-30px;--r:-5deg">درجة أولى</span>
-    <span class="tag" lang="en" style="--x:74%;--y:86%;--a:0.3;--dy:40px;--r:2deg">LATTE GRADE</span>
-    <span class="tag" lang="ar" style="--x:64%;--y:70%;--a:0.33;--dy:-30px;--r:-2deg">ممتازة</span>
-    <div class="answer">
-      <h2 class="h2">ما عندنا درجات.<br>كل منتجاتنا <b>ماتشا يابانية فاخرة 100%.</b></h2>
-      <p>هذي المسميات تجارية، وكثير منها ما له معيار موحّد. عشان كذا نكلمك عن الطعم، مو عن الاسم.</p>
-      <div class="trio">
-        <div style="--b:.78"><span class="script">Cloud</span><small>ناعمة وكريمية</small></div>
-        <div style="--b:.83"><span class="script">Grove</span><small>عطرية ويومية</small></div>
-        <div style="--b:.88"><span class="script">Wild</span><small>غنية وواضحة</small></div>
-      </div>
-      <p class="qlink">ما تدري أيها يناسبك؟ <a href="#quiz">عندنا اختبار يساعدك</a></p>
-    </div>
+<section id="names">
+  <div class="nmw">
+    <div class="nml"><span class="eyebrow">إيش يميزنا؟</span><h2 class="h2">كثرة المسميات تحيّر.</h2>
+      <div class="tags"><span class="tag" lang="en" style="--i:0;--r:-3deg">CEREMONIAL</span><span class="tag" lang="en" style="--i:1;--r:3deg">PREMIUM</span><span class="tag" lang="ar" style="--i:2;--r:-2deg">احتفالية</span><span class="tag" lang="en" style="--i:3;--r:2deg">CULINARY</span><span class="tag" lang="en" style="--i:4;--r:4deg">GRADE A</span><span class="tag" lang="ar" style="--i:5;--r:-4deg">درجة أولى</span><span class="tag" lang="en" style="--i:6;--r:-2deg">BARISTA GRADE</span><span class="tag" lang="ar" style="--i:7;--r:3deg">ممتازة</span><span class="tag" lang="en" style="--i:8;--r:2deg">LATTE GRADE</span></div></div>
+    <div class="answer"><h2 class="h2">ما عندنا درجات.<br>كل منتجاتنا <b>ماتشا يابانية فاخرة 100%.</b></h2>
+      <p>هذي مسميات تجارية، وكثير منها ما له معيار موحّد. عشان كذا نكلمك عن الطعم، مو عن الاسم.</p>
+      <div class="trio"><div><span class="script">Cloud</span><small>ناعمة وكريمية</small></div><div><span class="script">Grove</span><small>عطرية ويومية</small></div><div><span class="script">Wild</span><small>غنية وواضحة</small></div></div></div>
   </div>
 </section>
 
@@ -669,8 +658,6 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
     </div>
   </div>
 </section>
-
-
 
 
 
@@ -734,6 +721,21 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
       ${[[30, 330, 170, -22, '#6B8F3E'], [86, 336, 120, 8, '#86AB47'], [330, 330, 110, 18, '#6B8F3E'], [378, 346, 84, 40, '#86AB47']].map((a, i) => leaf(...a, i)).join('')}${flower(140, 262, '#FFBDBD')}
       <path d="M0 420C300 372 1100 372 1440 420Z" fill="#6B8F3E"/>` };
   $$('[data-scene]').forEach(s => s.innerHTML = S[s.dataset.scene]());
+  /* each product's world: whatever grows or drifts is lifted out into its own small picture, in the same place and order */
+  $$('.sc').forEach(s => {
+    const svg = (cls, vb, kids) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); e.setAttribute('viewBox', vb); e.setAttribute('class', cls); e.append(...kids); return e; };
+    const its = [...s.children].map(k => { const g = k.matches('.grow,.puff') ? k : k.querySelector('.grow,.puff'); if (!g) return { k };
+      const o = { k, i: g.style.getPropertyValue('--i'), kind: g.classList[0], at: /translate\(([\d.-]+) ([\d.-]+)/.exec(k.getAttribute('transform')) }; g.removeAttribute('class');
+      o.w = document.createElementNS('http://www.w3.org/2000/svg', 'g'); k.replaceWith(o.w); o.w.append(k); return o; });
+    its.forEach(o => { if (o.w) o.b = o.w.getBBox(); });
+    const box = document.createElement('div'); box.className = 'sc'; let st = null;
+    const put = (e, v) => { Object.entries(v).forEach(([n, x]) => e.style.setProperty('--' + n, x)); box.append(e); st = null; };
+    its.forEach(({ k, i, kind, at, b }) => {
+      if (b) { const e = svg('it ' + kind + (at ? ' leaf' : ''), [b.x, b.y, b.width, b.height].map(n => n.toFixed(1)).join(' '), [k]); if (at) e.style.transformOrigin = `${(at[1] - b.x) / b.width * 100}% ${(at[2] - b.y) / b.height * 100}%`;
+        put(e, { i, x: b.x - 300, y: 560 - b.y - b.height, w: b.width, h: b.height }); }
+      else if (k.matches('.fly')) { const e = document.createElement('i'), n = a => +k.getAttribute(a); e.className = 'fly'; e.style.animationDelay = k.style.animationDelay; put(e, { x: n('cx') - 300 - n('r'), y: 560 - n('cy') - n('r'), w: n('r') * 2 }); }
+      else { if (!st) { st = svg('st', '0 0 600 560', []); st.setAttribute('preserveAspectRatio', 'xMidYMax slice'); box.append(st); } st.append(k); } });
+    s.replaceWith(box); });
   /* the parting leaves, clouds and trees: each side is a picture of its own, so opening slides two ready layers instead of redrawing the scene */
   $$('.cv').forEach(l => { const r = l.cloneNode(true); l.after(r); [[l, 'cl'], [r, 'cr']].forEach(([s, me]) => { s.replaceChildren(...s.querySelector('.' + me).childNodes); s.classList.add(me); }); });
   const fit = new ResizeObserver(e => e.forEach(q => { const u = Math.max(q.contentRect.width / 600, q.contentRect.height / 560).toFixed(3); if (q.target.u !== u) q.target.style.setProperty('--u', q.target.u = u); }));
@@ -782,11 +784,13 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
   const show = d => wide ? only(d) : set(d, true);   // passing over is enough; tap and keyboard focus do the same
   doors.forEach(d => { d.addEventListener('pointerenter', () => show(d)); d.querySelector('button').onclick = () => show(d); d.addEventListener('focusin', () => show(d)); });
   if (wide) new IntersectionObserver((e, o) => { if (!e.some(q => q.isIntersecting)) return; o.disconnect(); doors.forEach((d, i) => setTimeout(() => d.classList.add('peek'), RM ? 0 : 150 + i * 170)); setTimeout(() => { doors.forEach(d => d.classList.remove('peek')); if (!doors.some(d => d.classList.contains('open'))) only(doors[0]); }, RM ? 0 : 1250); }, { threshold: .45 }).observe($('.drow'));
-  else { const io = new IntersectionObserver(e => e.forEach(q => { if (q.isIntersecting) { set(q.target, true); io.unobserve(q.target); } }), { rootMargin: '-28% 0px -28% 0px', threshold: .3 }); doors.forEach(d => io.observe(d)); }
+  else { const io = new IntersectionObserver(e => e.forEach(q => { if (q.isIntersecting) set(q.target, true); }), { rootMargin: '-28% 0px -28% 0px', threshold: .3 }); doors.forEach(d => io.observe(d)); }
 
   /* anything moving on its own rests while it is off screen */
-  const rest = new IntersectionObserver(e => e.forEach(q => q.target.classList.toggle('rest', !q.isIntersecting)), { rootMargin: '80px' });
+  const rest = new IntersectionObserver(e => e.forEach(q => { q.target.classList.toggle('rest', !q.isIntersecting); if (!wide && !q.isIntersecting && q.target.matches('.door')) set(q.target, false); }), { rootMargin: '80px' });
   [...doors, ...$$('#top,#names,#why,#quiz,#end')].forEach(q => { q.classList.add('rest'); rest.observe(q); });
+
+  const nm = $('#names'); new IntersectionObserver((e, o) => { if (e.some(q => q.isIntersecting)) { nm.classList.add('go'); o.disconnect(); } }, { rootMargin: '0px 0px -30% 0px' }).observe($('.tags'));
 
   /* quiz card: acts out the three steps twice, then rests */
   const qz = $('#quiz'); let tm = 0;
@@ -812,11 +816,6 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
      restyles one or two elements instead of the whole section. */
   const num = (el, v) => parseFloat(getComputedStyle(el).getPropertyValue(v)) || 0, parts = new Map();
   const part = (sec, q, ranges) => $$(sec + ' ' + q).forEach(el => { const k = document.querySelector(sec); parts.has(k) || parts.set(k, []); parts.get(k).push({ el, r: ranges(el), v: null }); });
-  part('#names', '.intro', () => [[.59, .71]]);
-  part('#names', '.tag', el => { const a = num(el, '--a'); return [[a, a + .25], [.4 + a * .2, .512 + a * .2], [.6, .8]]; });
-  part('#names', '.answer', () => [[.62, .79]]);
-  part('#names', '.trio div', el => { const q = num(el, '--b'); return [[q, q + .125]]; });
-  part('#names', '.qlink', () => [[.9, .984]]);
   part('#about', '.ghost-word', () => [[0, 1]]);
   part('#about', '.disc', () => [[0, .667]]);
   part('#about', '.stem', () => [[0, .77]]);
@@ -859,6 +858,8 @@ body.dark .nav .logo img{filter:brightness(0) invert(.93) sepia(.18)}
   const close = () => { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
   btn.addEventListener('click', e => { e.stopPropagation(); const o = !nav.classList.contains('open'); nav.classList.toggle('open', o); btn.setAttribute('aria-expanded', String(o)); });
   document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', close));
+  // switching language lands on the section you were reading
+  document.querySelector('.lang').addEventListener('click', e => { const now = [...document.querySelectorAll('section[id]')].filter(q => q.getBoundingClientRect().top < innerHeight * .5).pop(); e.currentTarget.hash = now && now.id !== 'top' ? now.id : ''; });
   document.addEventListener('click', e => { if (!e.target.closest('.nav')) close(); });
   addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   // the floating button shows during the story and steps aside once the products are near
